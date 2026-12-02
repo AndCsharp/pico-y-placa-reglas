@@ -2,16 +2,17 @@ name: Vigilar páginas oficiales
 
 # Cada día descarga las páginas oficiales de pico y placa y anota en
 # estado/pendientes.json las ciudades cuya página cambió. No modifica las
-# reglas: eso lo hace después la revisión, solo para esas ciudades.
+# reglas: abre un aviso (issue) para que quien las mantiene las revise.
 
 on:
   schedule:
-    # 3:30 a. m. hora de Colombia (08:30 UTC), antes de la revisión de las 4:00.
+    # 3:30 a. m. hora de Colombia (08:30 UTC).
     - cron: "30 8 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: publicar
@@ -40,4 +41,21 @@ jobs:
           else
             git commit -m "Vigilancia $(date -u +%Y-%m-%d): estado de las páginas oficiales"
             git push
+          fi
+
+      - name: Avisar si hay ciudades por revisar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -s estado/aviso.md ]; then
+            echo "Nada que avisar."
+            exit 0
+          fi
+          abierto=$(gh issue list --state open --search "in:title \"Pico y placa: ciudades por revisar\"" --json number --jq '.[0].number // empty')
+          if [ -n "$abierto" ]; then
+            # Ya hay un aviso abierto: se actualiza en vez de abrir otro cada día.
+            gh issue edit "$abierto" --body-file estado/aviso.md
+            echo "Aviso #$abierto actualizado."
+          else
+            gh issue create --title "Pico y placa: ciudades por revisar" --body-file estado/aviso.md
           fi

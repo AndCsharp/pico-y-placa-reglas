@@ -20,30 +20,32 @@ le cuesta una multa a una persona.** Por eso la regla de oro es:
 
 Un programa (`vigilar.py`, que corre solo cada día en GitHub Actions) descarga
 las páginas oficiales y anota en `estado/pendientes.json` las ciudades cuya
-página cambió. Ese programa no entiende el cambio; tú sí. Tu trabajo es
-interpretar esos cambios y actualizar las reglas, gastando lo menos posible.
+página cambió. También detecta las reglas que están por vencer. Con eso abre o
+actualiza un aviso (issue) titulado "Pico y placa: ciudades por revisar", cuyo
+texto está en `estado/aviso.md`. Ese programa no entiende el cambio: la
+interpretación y la actualización de las reglas se hacen a mano o con un
+asistente cuando el dueño del repositorio lo pide.
 
-## Qué hacer en cada ejecución
+## Qué hacer cuando te pidan revisar los pendientes
 
-1. Lee `estado/pendientes.json`.
-2. **Si está vacío (`{}`) y hoy NO es lunes: termina de inmediato.** No busques
-   nada, no edites nada, no hagas commit. Responde solo "Sin pendientes".
-3. **Si tiene ciudades:** para cada una abre las URL que indica y el resto del
-   sitio oficial de esa entidad, y averigua qué cambió respecto a lo que dice
-   `rules.json`: nueva rotación, cambio de horario, suspensión (fin de año,
-   Semana Santa, emergencias), prórroga o decreto nuevo. Muchas veces la página
-   cambió por otra cosa y la regla sigue igual: en ese caso solo actualiza
-   `source.verifiedAt`. Al terminar con una ciudad, quítala de
+1. Lee `estado/aviso.md` y `estado/pendientes.json`.
+2. **Ciudades cuya página cambió:** para cada una abre las URL que indica y el
+   resto del sitio oficial de esa entidad, y averigua qué cambió respecto a lo
+   que dice `rules.json`: nueva rotación, cambio de horario, suspensión (fin de
+   año, Semana Santa, emergencias), prórroga o decreto nuevo. Muchas veces la
+   página cambió por otra cosa y la regla sigue igual: en ese caso solo
+   actualiza `source.verifiedAt`. Al terminar con una ciudad, quítala de
    `estado/pendientes.json`. Si no pudiste resolverla, déjala y anótalo en la bitácora.
-4. **Los lunes, además, haz la revisión semanal completa**, porque hay cambios
-   que el vigilante no ve (sitios que bloquean programas, anuncios en noticias nuevas):
-   - Todas las ciudades con reglas (`rules` no vacío): busca en el sitio oficial
-     novedades de pico y placa de los últimos días.
-   - Las reglas que vencen en los próximos 15 días (`to` cercano) y las ciudades
-     con notas de "pendiente" o "por confirmar": suele haber un decreto nuevo.
-   - Unas 10 ciudades sin regla, empezando por las de `verifiedAt` más antiguo.
+3. **Reglas vencidas o por vencer:** busca en el sitio oficial la norma que la
+   reemplaza o la prorroga y cárgala.
+4. **Si te piden la revisión completa**, revisa además:
+   - Todas las ciudades con reglas (`rules` no vacío): novedades de pico y
+     placa de los últimos días en el sitio oficial.
+   - Las ciudades con notas de "pendiente" o "por confirmar".
+   - Las ciudades sin regla, empezando por las de `verifiedAt` más antiguo.
    - Las páginas marcadas en `estado/paginas.json` como `bloqueada`,
      `sin_texto`, `inestable` o `error`: el vigilante no pudo leerlas.
+5. Cuando no queden pendientes, cierra el aviso abierto (`gh issue close`).
 
 No re-investigues desde cero una ciudad cuya página oficial no cambió.
 
@@ -112,6 +114,6 @@ Reglas de edición:
    rama `claude/revision-AAAA-MM-DD`; el flujo de GitHub Actions la valida y la
    pasa a `main` sola. No abras pull request salvo que el flujo falle.
 
-No modifiques `validate.py`, `vigilar.py`, `vigilancia.json`, `estado/paginas.json`,
+No modifiques `validate.py`, `vigilar.py`, `vigilancia.json`, `estado/paginas.json`, `estado/aviso.md`,
 este archivo ni la carpeta `.github`. Si crees que
 el esquema necesita ampliarse, anótalo en `BITACORA.md` bajo "Para revisión manual".

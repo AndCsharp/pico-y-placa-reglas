@@ -24,6 +24,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 STATE_FILE = os.path.join(HERE, "estado", "paginas.json")
 PENDING_FILE = os.path.join(HERE, "estado", "pendientes.json")
 EXTRA_FILE = os.path.join(HERE, "vigilancia.json")
+NOTICE_FILE = os.path.join(HERE, "estado", "aviso.md")
+
+# Días de anticipación con que se avisa que una regla va a vencer.
+EXPIRY_DAYS = 15
 
 # Solo se compara el texto que habla de la medida, para no dar falsas alarmas
 # cuando la página cambia por otra cosa (noticias, banners, menús).
@@ -131,6 +135,60 @@ def targets(rules, extra):
     return out
 
 
+def expiring(rules, today):
+    """Reglas que vencen pronto o ya vencieron sin que haya una posterior."""
+    soon, expired = [], []
+    labels = {"carro": "carros", "moto": "motos"}
+    for city in rules["cities"]:
+        # Se mira cada tipo de vehículo por separado: en una ciudad puede
+        # vencer la regla de carros y seguir vigente la de motos.
+        for vehicle, label in labels.items():
+            own = [r for r in city.get("rules", [])
+                   if vehicle in r.get("types", []) and set(r.get("weekdays", [])) & {1, 2, 3, 4, 5}]
+            if not own or any(r.get("to") is None for r in own):
+                continue
+            last = datetime.date.fromisoformat(max(r["to"] for r in own))
+            left = (last - today).days
+            name = f"{city['name']} ({label})"
+            if left < 0:
+                expired.append((name, last))
+            elif left <= EXPIRY_DAYS:
+                soon.append((name, last, left))
+    return sorted(soon, key=lambda x: x[1]), sorted(expired)
+
+
+def notice(rules, pending, state, today):
+    """Texto del aviso para quien mantiene las reglas; vacío si no hay nada que hacer."""
+    soon, expired = expiring(rules, today)
+    if not pending and not soon and not expired:
+        return ""
+    by_id = {c["id"]: c for c in rules["cities"]}
+    out = ["Ciudades de pico y placa que necesitan revisión. Para cada una, abre la "
+           "fuente oficial, compara con `rules.json` y actualiza la regla siguiendo `CLAUDE.md`.", ""]
+    if pending:
+        out += ["## La página oficial cambió", ""]
+        for city_id, item in sorted(pending.items()):
+            out.append(f"- **{item['name']}** (desde {item['since']})")
+            out += [f"  - {u}" for u in item["urls"]]
+        out.append("")
+    if expired:
+        out += ["## Regla vencida: la app muestra \"norma por confirmar\"", ""]
+        out += [f"- **{name}**: venció el {end.isoformat()}" for name, end in expired]
+        out.append("")
+    if soon:
+        out += [f"## Regla que vence en los próximos {EXPIRY_DAYS} días", ""]
+        out += [f"- **{name}**: vence el {end.isoformat()} (faltan {left} días)"
+                for name, end, left in soon]
+        out.append("")
+    unreadable = sorted({by_id[c]["name"] for e in state.values()
+                         if e.get("status") != "ok" for c in e.get("cities", []) if c in by_id})
+    if unreadable and today.weekday() == 0:
+        out += ["## Revisión manual de los lunes", "",
+                "El vigilante no puede leer las páginas de estas ciudades; conviene mirarlas a mano:",
+                "", ", ".join(unreadable) + ".", ""]
+    return "\n".join(out).rstrip() + "\n"
+
+
 def main():
     dry = "--prueba" in sys.argv
     today = datetime.date.today().isoformat()
@@ -195,9 +253,15 @@ def main():
 
     print(f"{ok} páginas leídas, {changed} con cambios, {failed} sin acceso. "
           f"Ciudades pendientes de revisión: {len(pending)}.")
+    text = notice(rules, pending, state, datetime.date.today())
     if not dry:
         save(STATE_FILE, state)
         save(PENDING_FILE, pending)
+        with open(NOTICE_FILE, "w", encoding="utf-8", newline="\n") as f:
+            f.write(text)
+    if text:
+        print("--- aviso ---")
+        print(text)
 
 
 if __name__ == "__main__":
