@@ -50,4 +50,10 @@ jobs:
             esac
           done
           if [ -z "$cambiados" ]; then echo "Sin cambios que publicar."; exit 0; fi
+          # Si main avanzó (por ejemplo, por el vigilante), se pone el cambio encima.
+          git config user.name "publicador-pico-y-placa"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          git rebase origin/main
+          python validate.py
           git push origin "HEAD:main"
