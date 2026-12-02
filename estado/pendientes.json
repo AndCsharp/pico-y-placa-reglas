@@ -1,1 +1,23 @@
-{}
+{
+ "chia": {
+  "name": "Chía",
+  "since": "2026-12-02",
+  "urls": [
+   "https://chia-cundinamarca.gov.co/2025/DECRETOS/DECRETO%20137%20de%202025.pdf"
+  ]
+ },
+ "cucuta": {
+  "name": "Cúcuta",
+  "since": "2026-12-02",
+  "urls": [
+   "https://cucuta.gov.co/"
+  ]
+ },
+ "jamundi": {
+  "name": "Jamundí",
+  "since": "2026-12-02",
+  "urls": [
+   "https://www.jamundi.gov.co/Transparencia/Paginas/Decretos-Municipales.aspx"
+  ]
+ }
+}
