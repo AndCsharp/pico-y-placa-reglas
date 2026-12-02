@@ -1,1 +1,9 @@
-{}
+{
+ "jamundi": {
+  "name": "Jamundí",
+  "since": "2026-12-02",
+  "urls": [
+   "https://www.jamundi.gov.co/Transparencia/Paginas/Decretos-Municipales.aspx"
+  ]
+ }
+}
