@@ -7,6 +7,7 @@ name: Validar y publicar reglas
 on:
   push:
     branches: ["main", "claude/**"]
+    paths: ["rules.json", "validate.py", "BITACORA.md", "estado/pendientes.json", ".github/workflows/publicar.yml"]
   workflow_dispatch:
 
 permissions:
@@ -44,8 +45,8 @@ jobs:
           echo "Archivos cambiados:"; echo "$cambiados"
           for f in $cambiados; do
             case "$f" in
-              rules.json|BITACORA.md) ;;
-              *) echo "::error::La revisión automática solo puede cambiar rules.json y BITACORA.md (cambió $f). Requiere revisión manual."; exit 1 ;;
+              rules.json|BITACORA.md|estado/pendientes.json) ;;
+              *) echo "::error::La revisión automática solo puede cambiar rules.json, BITACORA.md y estado/pendientes.json (cambió $f). Requiere revisión manual."; exit 1 ;;
             esac
           done
           if [ -z "$cambiados" ]; then echo "Sin cambios que publicar."; exit 0; fi

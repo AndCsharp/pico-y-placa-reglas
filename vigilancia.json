@@ -1,0 +1,20 @@
+{
+ "bogota": [
+  "https://bogota.gov.co/mi-ciudad/movilidad"
+ ],
+ "medellin": [
+  "https://www.medellin.gov.co/es/sala-de-prensa/noticias/"
+ ],
+ "cali": [
+  "https://www.cali.gov.co/movilidad/"
+ ],
+ "bucaramanga": [
+  "https://transitobucaramanga.gov.co/dtb/atencion-y-servicios-a-la-ciudadania/pico-y-placa"
+ ],
+ "cucuta": [
+  "https://cucuta.gov.co/"
+ ],
+ "armenia": [
+  "https://armenia.gov.co/"
+ ]
+}

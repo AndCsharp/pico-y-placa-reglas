@@ -1,0 +1,43 @@
+name: Vigilar páginas oficiales
+
+# Cada día descarga las páginas oficiales de pico y placa y anota en
+# estado/pendientes.json las ciudades cuya página cambió. No modifica las
+# reglas: eso lo hace después la revisión, solo para esas ciudades.
+
+on:
+  schedule:
+    # 3:30 a. m. hora de Colombia (08:30 UTC), antes de la revisión de las 4:00.
+    - cron: "30 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  vigilar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Revisar páginas
+        run: python vigilar.py
+
+      - name: Guardar el estado
+        run: |
+          git config user.name "vigilante-pico-y-placa"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add estado
+          if git diff --cached --quiet; then
+            echo "Sin novedades."
+          else
+            git commit -m "Vigilancia $(date -u +%Y-%m-%d): estado de las páginas oficiales"
+            git push
+          fi

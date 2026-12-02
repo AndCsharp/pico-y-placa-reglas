@@ -5,7 +5,9 @@
 entidad y la norma que la respaldan, el enlace a la página oficial y la fecha en
 que se verificó.
 
-- Las reglas se revisan a diario contra las páginas oficiales de cada ciudad.
+- `vigilar.py` revisa cada día las páginas oficiales y avisa cuáles cambiaron.
+  Cuando una cambia, se revisa la norma y se actualiza la regla. Cada semana se
+  hace además una revisión completa.
 - Solo se cargan como regla calculable los datos que pudieron leerse en una
   fuente oficial. Lo que no se pudo confirmar queda marcado como tal.
 - `BITACORA.md` registra qué se revisó y qué cambió en cada revisión.

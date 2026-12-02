@@ -16,20 +16,36 @@ le cuesta una multa a una persona.** Por eso la regla de oro es:
   Ya se han encontrado tablas de prensa que contradicen a la alcaldía.
 - No uses datos de memoria. Todo se confirma en la web el día de la revisión.
 
-## Qué revisar en cada ejecución diaria
+## Cómo se reparte el trabajo
 
-1. **Ciudades con reglas** (`rules` no vacío): abre la página oficial de
-   `source.url` y busca en el sitio de la entidad novedades de pico y placa de
-   los últimos días. Interesa: nueva rotación, cambio de horario, suspensiones
-   (fin de año, Semana Santa, emergencias), prórrogas y decretos nuevos.
-2. **Reglas que vencen en los próximos 15 días** (`to` cercano) y ciudades con
-   notas de "pendiente" o "por confirmar": búscalas con prioridad; suele haber
-   un decreto nuevo que aún no se ha cargado.
-3. **Rotación de ciudades sin regla** (`rules` vacío): revisa cada día unas 8,
-   empezando por las de `verifiedAt` más antiguo, para intentar confirmar si hay
-   medida y cuál es. Así todas se revisan cada semana aproximadamente.
+Un programa (`vigilar.py`, que corre solo cada día en GitHub Actions) descarga
+las páginas oficiales y anota en `estado/pendientes.json` las ciudades cuya
+página cambió. Ese programa no entiende el cambio; tú sí. Tu trabajo es
+interpretar esos cambios y actualizar las reglas, gastando lo menos posible.
 
-No hace falta re-investigar desde cero una ciudad cuya página oficial no cambió.
+## Qué hacer en cada ejecución
+
+1. Lee `estado/pendientes.json`.
+2. **Si está vacío (`{}`) y hoy NO es lunes: termina de inmediato.** No busques
+   nada, no edites nada, no hagas commit. Responde solo "Sin pendientes".
+3. **Si tiene ciudades:** para cada una abre las URL que indica y el resto del
+   sitio oficial de esa entidad, y averigua qué cambió respecto a lo que dice
+   `rules.json`: nueva rotación, cambio de horario, suspensión (fin de año,
+   Semana Santa, emergencias), prórroga o decreto nuevo. Muchas veces la página
+   cambió por otra cosa y la regla sigue igual: en ese caso solo actualiza
+   `source.verifiedAt`. Al terminar con una ciudad, quítala de
+   `estado/pendientes.json`. Si no pudiste resolverla, déjala y anótalo en la bitácora.
+4. **Los lunes, además, haz la revisión semanal completa**, porque hay cambios
+   que el vigilante no ve (sitios que bloquean programas, anuncios en noticias nuevas):
+   - Todas las ciudades con reglas (`rules` no vacío): busca en el sitio oficial
+     novedades de pico y placa de los últimos días.
+   - Las reglas que vencen en los próximos 15 días (`to` cercano) y las ciudades
+     con notas de "pendiente" o "por confirmar": suele haber un decreto nuevo.
+   - Unas 10 ciudades sin regla, empezando por las de `verifiedAt` más antiguo.
+   - Las páginas marcadas en `estado/paginas.json` como `bloqueada`,
+     `sin_texto`, `inestable` o `error`: el vigilante no pudo leerlas.
+
+No re-investigues desde cero una ciudad cuya página oficial no cambió.
 
 ## Cómo editar `rules.json`
 
@@ -90,11 +106,12 @@ Reglas de edición:
 2. Agrega al inicio de `BITACORA.md` una entrada con la fecha y, por cada ciudad
    tocada: qué cambió, la URL oficial donde lo leíste y lo que quedó pendiente.
    Si no hubo cambios en ninguna ciudad, igual deja una línea con las ciudades revisadas.
-3. Haz commit solo de `rules.json` y `BITACORA.md` con un mensaje como
+3. Haz commit solo de `rules.json`, `BITACORA.md` y `estado/pendientes.json` con un mensaje como
    `Revisión 2026-12-02: Medellín suspende del 21-dic al 15-ene`.
 4. Publica: intenta `git push origin HEAD:main`. Si no se permite, empuja a una
    rama `claude/revision-AAAA-MM-DD`; el flujo de GitHub Actions la valida y la
    pasa a `main` sola. No abras pull request salvo que el flujo falle.
 
-No modifiques `validate.py`, este archivo ni la carpeta `.github`. Si crees que
+No modifiques `validate.py`, `vigilar.py`, `vigilancia.json`, `estado/paginas.json`,
+este archivo ni la carpeta `.github`. Si crees que
 el esquema necesita ampliarse, anótalo en `BITACORA.md` bajo "Para revisión manual".
