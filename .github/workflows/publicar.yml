@@ -1,0 +1,52 @@
+name: Validar y publicar reglas
+
+# La app descarga rules.json desde la rama main. Este flujo valida cada cambio
+# y, si llega en una rama de revisión (claude/...), lo pasa a main solo cuando
+# es válido y toca únicamente los archivos de datos.
+
+on:
+  push:
+    branches: ["main", "claude/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validar rules.json
+        run: |
+          if [ "${GITHUB_REF_NAME}" != "main" ] && git show origin/main:rules.json > /tmp/anterior.json 2>/dev/null; then
+            python validate.py /tmp/anterior.json
+          else
+            python validate.py
+          fi
+
+      - name: Publicar en main
+        if: github.ref_name != 'main'
+        run: |
+          set -e
+          cambiados=$(git diff --name-only origin/main...HEAD)
+          echo "Archivos cambiados:"; echo "$cambiados"
+          for f in $cambiados; do
+            case "$f" in
+              rules.json|BITACORA.md) ;;
+              *) echo "::error::La revisión automática solo puede cambiar rules.json y BITACORA.md (cambió $f). Requiere revisión manual."; exit 1 ;;
+            esac
+          done
+          if [ -z "$cambiados" ]; then echo "Sin cambios que publicar."; exit 0; fi
+          git push origin "HEAD:main"

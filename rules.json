@@ -1,0 +1,2883 @@
+{
+ "version": 2,
+ "updatedAt": "2026-12-01",
+ "cities": [
+  {
+   "id": "arauca",
+   "name": "Arauca",
+   "confidence": "baja",
+   "source": {
+    "entity": "Alcaldía de Arauca",
+    "norm": "",
+    "url": "",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [],
+   "notes": [
+    "No se encontró ninguna norma de pico y placa, pero no hay confirmación oficial de que no exista."
+   ]
+  },
+  {
+   "id": "armenia",
+   "name": "Armenia",
+   "confidence": "media",
+   "source": {
+    "entity": "Alcaldía de Armenia - Secretaría de Tránsito y Transporte",
+    "norm": "Decreto 135 de 2026",
+    "url": "https://armenia.gov.co/se-extiende-por-6-meses-medida-de-pico-y-placa-para-mitigar-impactos-de-obras-y-mejorar-la-movilidad",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [
+    {
+     "types": [
+      "carro",
+      "moto"
+     ],
+     "from": "2026-05-26",
+     "to": "2026-12-31",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "07:00",
+       "19:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        5,
+        6
+       ],
+       "2": [
+        7,
+        8
+       ],
+       "3": [
+        9,
+        0
+       ],
+       "4": [
+        1,
+        2
+       ],
+       "5": [
+        3,
+        4
+       ]
+      }
+     },
+     "digit": "last",
+     "skipHolidays": null,
+     "exemptFuels": [],
+     "exemptNote": "",
+     "suspended": []
+    }
+   ],
+   "notes": [
+    "En el sector norte hay una restricción adicional que la app no calcula: lunes 1 y 2, martes 3 y 4, miércoles 5 y 6, jueves 7 y 8, viernes 9 y 0, de 7:00 a 8:30 a. m. y de 5:30 a 7:00 p. m.",
+    "La prórroga de la medida después de noviembre de 2026 no pudo leerse en el decreto; la Alcaldía sigue publicando el pico y placa diario."
+   ]
+  },
+  {
+   "id": "barbosa",
+   "name": "Barbosa (Antioquia)",
+   "confidence": "baja",
+   "source": {
+    "entity": "Área Metropolitana del Valle de Aburrá",
+    "norm": "",
+    "url": "https://www.metropol.gov.co/Paginas/Noticias/Nueva%20rotacion%20del%20Pico%20y%20Placa%20en%20Medellin%20y%20el%20Valle%20de%20Aburra%202026.aspx",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [],
+   "notes": [
+    "Hace parte del Valle de Aburrá, cuya rotación común es la de Medellín, pero no se encontró el decreto ni una publicación de la Alcaldía que confirme cómo se aplica. Consulta a la autoridad de tránsito local."
+   ]
+  },
+  {
+   "id": "barrancabermeja",
+   "name": "Barrancabermeja",
+   "confidence": "media",
+   "source": {
+    "entity": "Alcaldía Distrital de Barrancabermeja",
+    "norm": "",
+    "url": "https://www.barrancabermeja.gov.co/publicaciones/59/noticias/",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [
+    "carro",
+    "moto"
+   ],
+   "rules": [],
+   "notes": [
+    "No se encontró ninguna norma de pico y placa por número de placa. Sí hay restricciones de parrillero en moto."
+   ]
+  },
+  {
+   "id": "barranquilla",
+   "name": "Barranquilla",
+   "confidence": "media",
+   "source": {
+    "entity": "Alcaldía de Barranquilla - Secretaría Distrital de Tránsito y Seguridad Vial",
+    "norm": "",
+    "url": "https://barranquilla.gov.co/transito/institucional/normatividad",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [
+    "carro",
+    "moto"
+   ],
+   "rules": [],
+   "notes": [
+    "No hay pico y placa permanente por número de placa para particulares; solo medidas temporales por eventos como el Carnaval.",
+    "Las motos no rotan por placa, pero tienen restricciones propias de zonas, parrillero y horario nocturno."
+   ]
+  },
+  {
+   "id": "bello",
+   "name": "Bello",
+   "confidence": "media",
+   "source": {
+    "entity": "Área Metropolitana del Valle de Aburrá",
+    "norm": "",
+    "url": "https://www.metropol.gov.co/Paginas/Noticias/Nueva%20rotacion%20del%20Pico%20y%20Placa%20en%20Medellin%20y%20el%20Valle%20de%20Aburra%202026.aspx",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [
+    {
+     "types": [
+      "carro"
+     ],
+     "from": "2026-08-03",
+     "to": "2027-01-31",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "05:00",
+       "20:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        5,
+        8
+       ],
+       "2": [
+        1,
+        4
+       ],
+       "3": [
+        0,
+        2
+       ],
+       "4": [
+        3,
+        6
+       ],
+       "5": [
+        7,
+        9
+       ]
+      }
+     },
+     "digit": "last",
+     "skipHolidays": true,
+     "exemptFuels": [
+      "electrico",
+      "gas"
+     ],
+     "exemptNote": "Híbridos: en Bello se ha exigido inscripción previa; la app los trata con restricción por precaución.",
+     "suspended": []
+    },
+    {
+     "types": [
+      "moto"
+     ],
+     "from": "2026-08-03",
+     "to": "2027-01-31",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "05:00",
+       "20:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        5,
+        8
+       ],
+       "2": [
+        1,
+        4
+       ],
+       "3": [
+        0,
+        2
+       ],
+       "4": [
+        3,
+        6
+       ],
+       "5": [
+        7,
+        9
+       ]
+      }
+     },
+     "digit": "first",
+     "skipHolidays": true,
+     "exemptFuels": [
+      "electrico"
+     ],
+     "exemptNote": "",
+     "suspended": []
+    }
+   ],
+   "notes": [
+    "Aplica la rotación común del Valle de Aburrá, aprobada por el Consejo Metropolitano de Movilidad. El decreto propio del municipio no pudo leerse; confirma las vías exentas con la autoridad de tránsito local.",
+    "A diferencia de Medellín, en Bello sí hay restricción en la Autopista Norte y la Avenida Regional.",
+    "La rotación cambia cada semestre y la medida suele suspenderse a fin de año y en Semana Santa."
+   ]
+  },
+  {
+   "id": "bogota",
+   "name": "Bogotá",
+   "confidence": "alta",
+   "source": {
+    "entity": "Secretaría Distrital de Movilidad de Bogotá",
+    "norm": "Decreto 652 de 2025, artículos 227 a 230",
+    "url": "https://www.movilidadbogota.gov.co/pico-y-placa",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [
+    "moto"
+   ],
+   "rules": [
+    {
+     "types": [
+      "carro"
+     ],
+     "from": "2026-01-01",
+     "to": null,
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "06:00",
+       "21:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "dateParity",
+      "even": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "odd": [
+       6,
+       7,
+       8,
+       9,
+       0
+      ]
+     },
+     "digit": "last",
+     "skipHolidays": true,
+     "exemptFuels": [
+      "electrico",
+      "hibrido"
+     ],
+     "exemptNote": "En Bogotá la excepción requiere inscribir el vehículo ante la Secretaría de Movilidad.",
+     "suspended": []
+    }
+   ],
+   "notes": [
+    "Los vehículos matriculados fuera de Bogotá tienen además restricción algunos sábados; la app no calcula esa medida. Consúltala en la fuente oficial.",
+    "El Pico y Placa Solidario (permiso pago para circular) solo se tramita en movilidadbogota.gov.co. Hay páginas falsas.",
+    "La Alcaldía suele suspender la medida algunos días de fin de año; la app se actualiza cuando lo anuncia."
+   ]
+  },
+  {
+   "id": "bucaramanga",
+   "name": "Bucaramanga",
+   "confidence": "alta",
+   "source": {
+    "entity": "Dirección de Tránsito de Bucaramanga",
+    "norm": "Resolución 854 de 2025",
+    "url": "https://transitobucaramanga.gov.co/consulta_resoluciones_DTB/uploads/RESOLUCION-854-2025-PICOYPLACA.pdf",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [
+    {
+     "types": [
+      "carro",
+      "moto"
+     ],
+     "from": "2026-10-05",
+     "to": "2026-12-31",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "06:00",
+       "20:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        5,
+        6
+       ],
+       "2": [
+        7,
+        8
+       ],
+       "3": [
+        9,
+        0
+       ],
+       "4": [
+        1,
+        2
+       ],
+       "5": [
+        3,
+        4
+       ]
+      }
+     },
+     "digit": "last",
+     "skipHolidays": true,
+     "exemptFuels": [
+      "electrico",
+      "hibrido",
+      "gas"
+     ],
+     "exemptNote": "Gas natural: solo modelos 2019 o posteriores con certificado vigente.",
+     "suspended": []
+    },
+    {
+     "types": [
+      "carro",
+      "moto"
+     ],
+     "from": "2026-12-01",
+     "to": "2026-12-31",
+     "weekdays": [
+      6
+     ],
+     "windows": [
+      [
+       "09:00",
+       "13:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "dates",
+      "days": {
+       "2026-12-05": [
+        5,
+        6
+       ],
+       "2026-12-12": [
+        7,
+        8
+       ],
+       "2026-12-19": [
+        9,
+        0
+       ],
+       "2026-12-26": [
+        1,
+        2
+       ]
+      }
+     },
+     "digit": "last",
+     "skipHolidays": true,
+     "exemptFuels": [
+      "electrico",
+      "hibrido",
+      "gas"
+     ],
+     "exemptNote": "",
+     "suspended": []
+    }
+   ],
+   "notes": [
+    "Los sábados la restricción es de 9:00 a. m. a 1:00 p. m. y los números cambian cada semana según el calendario oficial.",
+    "La rotación cambia cada trimestre. No hay suspensión de fin de año publicada."
+   ]
+  },
+  {
+   "id": "buenaventura",
+   "name": "Buenaventura",
+   "confidence": "alta",
+   "source": {
+    "entity": "Alcaldía Distrital de Buenaventura - Secretaría de Tránsito y Transporte",
+    "norm": "Decreto 0248 de 2026",
+    "url": "https://www.buenaventura.gov.co/articulos/pico-y-placa",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [
+    "moto"
+   ],
+   "rules": [
+    {
+     "types": [
+      "carro"
+     ],
+     "from": "2026-07-01",
+     "to": "2026-12-31",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "07:00",
+       "19:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        9,
+        0
+       ],
+       "2": [
+        1,
+        2
+       ],
+       "3": [
+        3,
+        4
+       ],
+       "4": [
+        5,
+        6
+       ],
+       "5": [
+        7,
+        8
+       ]
+      }
+     },
+     "digit": "last",
+     "skipHolidays": true,
+     "exemptFuels": [
+      "electrico",
+      "hibrido"
+     ],
+     "exemptNote": "",
+     "suspended": []
+    }
+   ],
+   "notes": [
+    "Quien entra a la ciudad con restricción puede mostrar el recibo del último peaje para llegar a un sitio donde parquear."
+   ]
+  },
+  {
+   "id": "buga",
+   "name": "Buga",
+   "confidence": "media",
+   "source": {
+    "entity": "Alcaldía de Guadalajara de Buga",
+    "norm": "",
+    "url": "https://www.guadalajaradebuga-valle.gov.co/",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [
+    "carro",
+    "moto"
+   ],
+   "rules": [],
+   "notes": [
+    "No se encontró ninguna norma de pico y placa por número de placa."
+   ]
+  },
+  {
+   "id": "caldas",
+   "name": "Caldas (Antioquia)",
+   "confidence": "media",
+   "source": {
+    "entity": "Área Metropolitana del Valle de Aburrá",
+    "norm": "",
+    "url": "https://www.metropol.gov.co/Paginas/Noticias/Nueva%20rotacion%20del%20Pico%20y%20Placa%20en%20Medellin%20y%20el%20Valle%20de%20Aburra%202026.aspx",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [
+    {
+     "types": [
+      "carro"
+     ],
+     "from": "2026-08-03",
+     "to": "2027-01-31",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "05:00",
+       "20:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        5,
+        8
+       ],
+       "2": [
+        1,
+        4
+       ],
+       "3": [
+        0,
+        2
+       ],
+       "4": [
+        3,
+        6
+       ],
+       "5": [
+        7,
+        9
+       ]
+      }
+     },
+     "digit": "last",
+     "skipHolidays": true,
+     "exemptFuels": [
+      "electrico",
+      "hibrido",
+      "gas"
+     ],
+     "exemptNote": "",
+     "suspended": []
+    },
+    {
+     "types": [
+      "moto"
+     ],
+     "from": "2026-08-03",
+     "to": "2027-01-31",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "05:00",
+       "20:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        5,
+        8
+       ],
+       "2": [
+        1,
+        4
+       ],
+       "3": [
+        0,
+        2
+       ],
+       "4": [
+        3,
+        6
+       ],
+       "5": [
+        7,
+        9
+       ]
+      }
+     },
+     "digit": "first",
+     "skipHolidays": true,
+     "exemptFuels": [
+      "electrico"
+     ],
+     "exemptNote": "",
+     "suspended": []
+    }
+   ],
+   "notes": [
+    "Aplica la rotación común del Valle de Aburrá, aprobada por el Consejo Metropolitano de Movilidad. El decreto propio del municipio no pudo leerse; confirma las vías exentas con la autoridad de tránsito local.",
+    "La rotación cambia cada semestre y la medida suele suspenderse a fin de año y en Semana Santa."
+   ]
+  },
+  {
+   "id": "cali",
+   "name": "Cali",
+   "confidence": "media",
+   "source": {
+    "entity": "Alcaldía de Santiago de Cali - Secretaría de Movilidad",
+    "norm": "",
+    "url": "https://www.cali.gov.co/boletines/publicaciones/193096/pico-y-placa-rota-en-cali-para-el-segundo-semestre-de-2026-nueva-medida-rige-desde-el-1-de-julio/",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [
+    "moto"
+   ],
+   "rules": [
+    {
+     "types": [
+      "carro"
+     ],
+     "from": "2026-07-01",
+     "to": "2026-12-31",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "06:00",
+       "19:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        9,
+        0
+       ],
+       "2": [
+        1,
+        2
+       ],
+       "3": [
+        3,
+        4
+       ],
+       "4": [
+        5,
+        6
+       ],
+       "5": [
+        7,
+        8
+       ]
+      }
+     },
+     "digit": "last",
+     "skipHolidays": true,
+     "exemptFuels": [
+      "electrico"
+     ],
+     "exemptNote": "",
+     "suspended": []
+    }
+   ],
+   "notes": [
+    "La rotación cambia cada semestre. No hay suspensión de fin de año anunciada.",
+    "Híbridos: hay indicios de que están exentos, pero no pudo confirmarse en el decreto. La app los trata con restricción por precaución."
+   ]
+  },
+  {
+   "id": "cartagena",
+   "name": "Cartagena",
+   "confidence": "media",
+   "source": {
+    "entity": "Alcaldía de Cartagena - Departamento Administrativo de Tránsito y Transporte (DATT)",
+    "norm": "Decreto 0015 de 2026",
+    "url": "https://www.cartagena.gov.co/noticias/nuevo-rotacion-pico-placa-para-motos-vehiculos-particulares-cartagena",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [
+    {
+     "types": [
+      "carro"
+     ],
+     "from": "2026-10-05",
+     "to": "2026-12-10",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "07:00",
+       "09:00"
+      ],
+      [
+       "18:00",
+       "20:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        1,
+        2
+       ],
+       "2": [
+        3,
+        4
+       ],
+       "3": [
+        5,
+        6
+       ],
+       "4": [
+        7,
+        8
+       ],
+       "5": [
+        9,
+        0
+       ]
+      }
+     },
+     "digit": "last",
+     "skipHolidays": true,
+     "exemptFuels": [],
+     "exemptNote": "",
+     "suspended": []
+    },
+    {
+     "types": [
+      "moto"
+     ],
+     "from": "2026-10-05",
+     "to": "2027-01-22",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "05:00",
+       "23:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        1,
+        2
+       ],
+       "2": [
+        3,
+        4
+       ],
+       "3": [
+        5,
+        6
+       ],
+       "4": [
+        7,
+        8
+       ],
+       "5": [
+        9,
+        0
+       ]
+      }
+     },
+     "digit": "last",
+     "skipHolidays": true,
+     "exemptFuels": [],
+     "exemptNote": "",
+     "suspended": []
+    }
+   ],
+   "notes": [
+    "Desde el 11 de diciembre de 2026 hay comunicados oficiales que no coinciden sobre el horario de carros en temporada (franjas o 24 horas). Por eso la app marca esas fechas como norma por confirmar.",
+    "Motos: además hay prohibición nocturna de 11:00 p. m. a 5:00 a. m. y no pueden ingresar al Centro, San Diego, La Matuna y Getsemaní."
+   ]
+  },
+  {
+   "id": "chia",
+   "name": "Chía",
+   "confidence": "media",
+   "source": {
+    "entity": "Alcaldía de Chía - Secretaría de Movilidad",
+    "norm": "Decreto 137 de 2025 (solo vehículos de carga)",
+    "url": "https://chia-cundinamarca.gov.co/2025/DECRETOS/DECRETO%20137%20de%202025.pdf",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [
+    "carro",
+    "moto"
+   ],
+   "rules": [],
+   "notes": [
+    "La única medida publicada es para vehículos de carga de más de 3,4 toneladas. No hay norma para carros ni motos particulares."
+   ]
+  },
+  {
+   "id": "copacabana",
+   "name": "Copacabana",
+   "confidence": "media",
+   "source": {
+    "entity": "Área Metropolitana del Valle de Aburrá",
+    "norm": "",
+    "url": "https://www.metropol.gov.co/Paginas/Noticias/Nueva%20rotacion%20del%20Pico%20y%20Placa%20en%20Medellin%20y%20el%20Valle%20de%20Aburra%202026.aspx",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [
+    {
+     "types": [
+      "carro"
+     ],
+     "from": "2026-08-03",
+     "to": "2027-01-31",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "05:00",
+       "20:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        5,
+        8
+       ],
+       "2": [
+        1,
+        4
+       ],
+       "3": [
+        0,
+        2
+       ],
+       "4": [
+        3,
+        6
+       ],
+       "5": [
+        7,
+        9
+       ]
+      }
+     },
+     "digit": "last",
+     "skipHolidays": true,
+     "exemptFuels": [
+      "electrico",
+      "hibrido",
+      "gas"
+     ],
+     "exemptNote": "",
+     "suspended": []
+    },
+    {
+     "types": [
+      "moto"
+     ],
+     "from": "2026-08-03",
+     "to": "2027-01-31",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "05:00",
+       "20:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        5,
+        8
+       ],
+       "2": [
+        1,
+        4
+       ],
+       "3": [
+        0,
+        2
+       ],
+       "4": [
+        3,
+        6
+       ],
+       "5": [
+        7,
+        9
+       ]
+      }
+     },
+     "digit": "first",
+     "skipHolidays": true,
+     "exemptFuels": [
+      "electrico"
+     ],
+     "exemptNote": "",
+     "suspended": []
+    }
+   ],
+   "notes": [
+    "Aplica la rotación común del Valle de Aburrá, aprobada por el Consejo Metropolitano de Movilidad. El decreto propio del municipio no pudo leerse; confirma las vías exentas con la autoridad de tránsito local.",
+    "La rotación cambia cada semestre y la medida suele suspenderse a fin de año y en Semana Santa."
+   ]
+  },
+  {
+   "id": "cucuta",
+   "name": "Cúcuta",
+   "confidence": "media",
+   "source": {
+    "entity": "Alcaldía de San José de Cúcuta - Secretaría de Tránsito",
+    "norm": "Decreto 0212 de 2024",
+    "url": "https://cucuta.gov.co/comenzo-a-regir-nuevo-decreto-que-regula-el-pico-y-placa-y-placa-dia-en-cucuta/",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [
+    {
+     "types": [
+      "carro",
+      "moto"
+     ],
+     "from": "2024-04-26",
+     "to": null,
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "07:00",
+       "08:30"
+      ],
+      [
+       "11:30",
+       "14:30"
+      ],
+      [
+       "17:30",
+       "19:30"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        1,
+        2
+       ],
+       "2": [
+        3,
+        4
+       ],
+       "3": [
+        5,
+        6
+       ],
+       "4": [
+        7,
+        8
+       ],
+       "5": [
+        9,
+        0
+       ]
+      }
+     },
+     "digit": "last",
+     "skipHolidays": null,
+     "exemptFuels": [],
+     "exemptNote": "",
+     "suspended": []
+    }
+   ],
+   "notes": [
+    "Esta regla es para vehículos matriculados en el área metropolitana (Cúcuta, Los Patios, Villa del Rosario, El Zulia).",
+    "Los vehículos con placa de otra región o extranjera tienen 'placa día': no circulan de 7:00 a. m. a 8:00 p. m. dentro de los anillos viales, con los mismos números por día. La app no calcula ese caso."
+   ]
+  },
+  {
+   "id": "dosquebradas",
+   "name": "Dosquebradas",
+   "confidence": "alta",
+   "source": {
+    "entity": "Alcaldía de Dosquebradas - Secretaría de Tránsito y Movilidad",
+    "norm": "",
+    "url": "https://www.dosquebradas.gov.co/web/dosquebradas/ciudad/sala-de-prensa/noticias/303-vigencia-2026/10128-dosquebradas-retoma-desde-este-lunes-el-pico-y-placa-tradicional",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [
+    {
+     "types": [
+      "carro"
+     ],
+     "from": "2026-09-28",
+     "to": null,
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "06:00",
+       "20:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        0,
+        1
+       ],
+       "2": [
+        2,
+        3
+       ],
+       "3": [
+        4,
+        5
+       ],
+       "4": [
+        6,
+        7
+       ],
+       "5": [
+        8,
+        9
+       ]
+      }
+     },
+     "digit": "last",
+     "skipHolidays": null,
+     "exemptFuels": [],
+     "exemptNote": "",
+     "suspended": []
+    },
+    {
+     "types": [
+      "moto"
+     ],
+     "from": "2026-09-28",
+     "to": null,
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "06:00",
+       "20:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        0,
+        1
+       ],
+       "2": [
+        2,
+        3
+       ],
+       "3": [
+        4,
+        5
+       ],
+       "4": [
+        6,
+        7
+       ],
+       "5": [
+        8,
+        9
+       ]
+      }
+     },
+     "digit": "first",
+     "skipHolidays": null,
+     "exemptFuels": [],
+     "exemptNote": "",
+     "suspended": []
+    }
+   ],
+   "notes": [
+    "Misma rotación de Pereira. El comunicado oficial no menciona excepciones por combustible ni festivos."
+   ]
+  },
+  {
+   "id": "duitama",
+   "name": "Duitama",
+   "confidence": "baja",
+   "source": {
+    "entity": "Alcaldía de Duitama - Secretaría de Tránsito y Transporte",
+    "norm": "",
+    "url": "",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [],
+   "notes": [
+    "No se pudo confirmar en la fuente oficial si hay pico y placa. Las páginas no oficiales se contradicen."
+   ]
+  },
+  {
+   "id": "envigado",
+   "name": "Envigado",
+   "confidence": "media",
+   "source": {
+    "entity": "Área Metropolitana del Valle de Aburrá",
+    "norm": "",
+    "url": "https://www.metropol.gov.co/Paginas/Noticias/Nueva%20rotacion%20del%20Pico%20y%20Placa%20en%20Medellin%20y%20el%20Valle%20de%20Aburra%202026.aspx",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [
+    {
+     "types": [
+      "carro"
+     ],
+     "from": "2026-08-03",
+     "to": "2027-01-31",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "05:00",
+       "20:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        5,
+        8
+       ],
+       "2": [
+        1,
+        4
+       ],
+       "3": [
+        0,
+        2
+       ],
+       "4": [
+        3,
+        6
+       ],
+       "5": [
+        7,
+        9
+       ]
+      }
+     },
+     "digit": "last",
+     "skipHolidays": true,
+     "exemptFuels": [
+      "electrico",
+      "hibrido",
+      "gas"
+     ],
+     "exemptNote": "",
+     "suspended": []
+    },
+    {
+     "types": [
+      "moto"
+     ],
+     "from": "2026-08-03",
+     "to": "2027-01-31",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "05:00",
+       "20:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        5,
+        8
+       ],
+       "2": [
+        1,
+        4
+       ],
+       "3": [
+        0,
+        2
+       ],
+       "4": [
+        3,
+        6
+       ],
+       "5": [
+        7,
+        9
+       ]
+      }
+     },
+     "digit": "first",
+     "skipHolidays": true,
+     "exemptFuels": [
+      "electrico"
+     ],
+     "exemptNote": "",
+     "suspended": []
+    }
+   ],
+   "notes": [
+    "Aplica la rotación común del Valle de Aburrá, aprobada por el Consejo Metropolitano de Movilidad. El decreto propio del municipio no pudo leerse; confirma las vías exentas con la autoridad de tránsito local.",
+    "La rotación cambia cada semestre y la medida suele suspenderse a fin de año y en Semana Santa."
+   ]
+  },
+  {
+   "id": "florencia",
+   "name": "Florencia",
+   "confidence": "baja",
+   "source": {
+    "entity": "Alcaldía de Florencia - Secretaría de Transporte y Movilidad",
+    "norm": "",
+    "url": "",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [],
+   "notes": [
+    "No se encontró norma de pico y placa en la fuente oficial. Hay jornadas de día sin carro y sin moto."
+   ]
+  },
+  {
+   "id": "floridablanca",
+   "name": "Floridablanca",
+   "confidence": "media",
+   "source": {
+    "entity": "Alcaldía de Floridablanca - Dirección de Tránsito y Transporte",
+    "norm": "Resolución 008 de 2026",
+    "url": "https://www.floridablanca.gov.co/publicaciones/1872/proxima-semana-dia-sin-carro-y-rota-pico-y-placa/",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [
+    {
+     "types": [
+      "carro",
+      "moto"
+     ],
+     "from": "2026-10-05",
+     "to": "2026-12-31",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "06:00",
+       "20:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        5,
+        6
+       ],
+       "2": [
+        7,
+        8
+       ],
+       "3": [
+        9,
+        0
+       ],
+       "4": [
+        1,
+        2
+       ],
+       "5": [
+        3,
+        4
+       ]
+      }
+     },
+     "digit": "last",
+     "skipHolidays": null,
+     "exemptFuels": [],
+     "exemptNote": "",
+     "suspended": []
+    }
+   ],
+   "notes": [
+    "Los sábados hay restricción de 9:00 a. m. a 1:00 p. m. con números que cambian cada semana; la app no la calcula porque Floridablanca no ha publicado el calendario de diciembre.",
+    "Las excepciones por combustible no pudieron leerse en la resolución."
+   ]
+  },
+  {
+   "id": "fusagasuga",
+   "name": "Fusagasugá",
+   "confidence": "baja",
+   "source": {
+    "entity": "Alcaldía de Fusagasugá - Secretaría de Movilidad",
+    "norm": "",
+    "url": "",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [],
+   "notes": [
+    "No se encontró un decreto vigente de pico y placa, pero no hay confirmación oficial de que no exista."
+   ]
+  },
+  {
+   "id": "girardot",
+   "name": "Girardot",
+   "confidence": "baja",
+   "source": {
+    "entity": "Alcaldía de Girardot - Secretaría de Tránsito",
+    "norm": "",
+    "url": "",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [],
+   "notes": [
+    "No se encontró un decreto vigente de pico y placa, pero no hay confirmación oficial de que no exista."
+   ]
+  },
+  {
+   "id": "girardota",
+   "name": "Girardota",
+   "confidence": "baja",
+   "source": {
+    "entity": "Área Metropolitana del Valle de Aburrá",
+    "norm": "",
+    "url": "https://www.metropol.gov.co/Paginas/Noticias/Nueva%20rotacion%20del%20Pico%20y%20Placa%20en%20Medellin%20y%20el%20Valle%20de%20Aburra%202026.aspx",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [],
+   "notes": [
+    "Hace parte del Valle de Aburrá, cuya rotación común es la de Medellín, pero no se encontró el decreto ni una publicación de la Alcaldía que confirme cómo se aplica. Consulta a la Secretaría de Tránsito local."
+   ]
+  },
+  {
+   "id": "giron",
+   "name": "Girón",
+   "confidence": "baja",
+   "source": {
+    "entity": "Alcaldía de Girón - Secretaría de Tránsito y Transporte",
+    "norm": "",
+    "url": "https://www.giron-santander.gov.co/",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [],
+   "notes": [
+    "Hay pico y placa, pero la norma de 2026 no pudo leerse. Se reporta la misma rotación de Bucaramanga, en algunos corredores viales. Confírmalo con la Secretaría de Tránsito."
+   ]
+  },
+  {
+   "id": "ibague",
+   "name": "Ibagué",
+   "confidence": "media",
+   "source": {
+    "entity": "Alcaldía de Ibagué - Secretaría de Movilidad",
+    "norm": "Decreto 0768 de 2025",
+    "url": "https://ibague.gov.co/portal/index.php",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [
+    {
+     "types": [
+      "carro"
+     ],
+     "from": "2026-07-01",
+     "to": "2026-12-31",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "06:00",
+       "21:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        6,
+        7
+       ],
+       "2": [
+        8,
+        9
+       ],
+       "3": [
+        0,
+        1
+       ],
+       "4": [
+        2,
+        3
+       ],
+       "5": [
+        4,
+        5
+       ]
+      }
+     },
+     "digit": "last",
+     "skipHolidays": null,
+     "exemptFuels": [],
+     "exemptNote": "",
+     "suspended": []
+    }
+   ],
+   "notes": [
+    "Hora valle: los vehículos matriculados en Ibagué pueden circular en su día de restricción de 9:00 a 11:00 a. m. y de 3:00 a 5:00 p. m.",
+    "Lunes y martes se comprobaron en el portal de la Alcaldía; miércoles a viernes siguen la misma secuencia publicada.",
+    "Motos: las fuentes oficiales no las mencionan; no pudo confirmarse si tienen medida."
+   ]
+  },
+  {
+   "id": "ipiales",
+   "name": "Ipiales",
+   "confidence": "baja",
+   "source": {
+    "entity": "Alcaldía de Ipiales - Secretaría de Tránsito y Transporte",
+    "norm": "",
+    "url": "https://www.ipiales-narino.gov.co/",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [],
+   "notes": [
+    "Se reporta una restricción para particulares y motos en el área urbana, pero no se encontró la norma en la fuente oficial."
+   ]
+  },
+  {
+   "id": "itagui",
+   "name": "Itagüí",
+   "confidence": "alta",
+   "source": {
+    "entity": "Alcaldía de Itagüí - Secretaría de Movilidad",
+    "norm": "Decreto 1011 de 2026",
+    "url": "https://www.transitoitagui.gov.co/wp-content/uploads/2026/08/decreto_1011_-2026_picoyplaca.pdf",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [
+    {
+     "types": [
+      "carro"
+     ],
+     "from": "2026-08-03",
+     "to": "2027-01-31",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "05:00",
+       "20:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        5,
+        8
+       ],
+       "2": [
+        1,
+        4
+       ],
+       "3": [
+        0,
+        2
+       ],
+       "4": [
+        3,
+        6
+       ],
+       "5": [
+        7,
+        9
+       ]
+      }
+     },
+     "digit": "last",
+     "skipHolidays": true,
+     "exemptFuels": [
+      "electrico",
+      "hibrido",
+      "gas"
+     ],
+     "exemptNote": "El gas de fábrica o con conversión registrada en la licencia de tránsito no requiere inscripción.",
+     "suspended": []
+    },
+    {
+     "types": [
+      "moto"
+     ],
+     "from": "2026-08-03",
+     "to": "2027-01-31",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "05:00",
+       "20:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        5,
+        8
+       ],
+       "2": [
+        1,
+        4
+       ],
+       "3": [
+        0,
+        2
+       ],
+       "4": [
+        3,
+        6
+       ],
+       "5": [
+        7,
+        9
+       ]
+      }
+     },
+     "digit": "first",
+     "skipHolidays": true,
+     "exemptFuels": [
+      "electrico"
+     ],
+     "exemptNote": "",
+     "suspended": []
+    }
+   ],
+   "notes": [
+    "Misma rotación de Medellín, con decreto propio. No aplica en el tramo de la Autopista Sur.",
+    "La rotación cambia cada semestre y la medida suele suspenderse a fin de año y en Semana Santa."
+   ]
+  },
+  {
+   "id": "jamundi",
+   "name": "Jamundí",
+   "confidence": "media",
+   "source": {
+    "entity": "Alcaldía de Jamundí",
+    "norm": "",
+    "url": "https://www.jamundi.gov.co/Transparencia/Paginas/Decretos-Municipales.aspx",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [
+    "carro",
+    "moto"
+   ],
+   "rules": [],
+   "notes": [
+    "No se encontró ninguna norma de pico y placa. Al entrar a Cali aplica el pico y placa de Cali."
+   ]
+  },
+  {
+   "id": "la_estrella",
+   "name": "La Estrella",
+   "confidence": "media",
+   "source": {
+    "entity": "Área Metropolitana del Valle de Aburrá",
+    "norm": "",
+    "url": "https://www.metropol.gov.co/Paginas/Noticias/Nueva%20rotacion%20del%20Pico%20y%20Placa%20en%20Medellin%20y%20el%20Valle%20de%20Aburra%202026.aspx",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [
+    {
+     "types": [
+      "carro"
+     ],
+     "from": "2026-08-03",
+     "to": "2027-01-31",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "05:00",
+       "20:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        5,
+        8
+       ],
+       "2": [
+        1,
+        4
+       ],
+       "3": [
+        0,
+        2
+       ],
+       "4": [
+        3,
+        6
+       ],
+       "5": [
+        7,
+        9
+       ]
+      }
+     },
+     "digit": "last",
+     "skipHolidays": true,
+     "exemptFuels": [
+      "electrico",
+      "hibrido",
+      "gas"
+     ],
+     "exemptNote": "",
+     "suspended": []
+    },
+    {
+     "types": [
+      "moto"
+     ],
+     "from": "2026-08-03",
+     "to": "2027-01-31",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "05:00",
+       "20:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        5,
+        8
+       ],
+       "2": [
+        1,
+        4
+       ],
+       "3": [
+        0,
+        2
+       ],
+       "4": [
+        3,
+        6
+       ],
+       "5": [
+        7,
+        9
+       ]
+      }
+     },
+     "digit": "first",
+     "skipHolidays": true,
+     "exemptFuels": [
+      "electrico"
+     ],
+     "exemptNote": "",
+     "suspended": []
+    }
+   ],
+   "notes": [
+    "Aplica la rotación común del Valle de Aburrá, aprobada por el Consejo Metropolitano de Movilidad. El decreto propio del municipio no pudo leerse; confirma las vías exentas con la autoridad de tránsito local.",
+    "La rotación cambia cada semestre y la medida suele suspenderse a fin de año y en Semana Santa."
+   ]
+  },
+  {
+   "id": "leticia",
+   "name": "Leticia",
+   "confidence": "baja",
+   "source": {
+    "entity": "Alcaldía de Leticia",
+    "norm": "",
+    "url": "",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [],
+   "notes": [
+    "No se encontró ninguna norma de pico y placa, pero no hay confirmación oficial de que no exista."
+   ]
+  },
+  {
+   "id": "magangue",
+   "name": "Magangué",
+   "confidence": "baja",
+   "source": {
+    "entity": "Alcaldía de Magangué",
+    "norm": "",
+    "url": "",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [
+    "carro"
+   ],
+   "rules": [],
+   "notes": [
+    "Para motos pudo existir una restricción cuya norma y vigencia no se hallaron."
+   ]
+  },
+  {
+   "id": "maicao",
+   "name": "Maicao",
+   "confidence": "baja",
+   "source": {
+    "entity": "Alcaldía de Maicao",
+    "norm": "",
+    "url": "",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [
+    "carro"
+   ],
+   "rules": [],
+   "notes": [
+    "Para motos y motocarros hubo una restricción por placa (Decreto 144 de 2021) cuya vigencia no pudo confirmarse."
+   ]
+  },
+  {
+   "id": "manizales",
+   "name": "Manizales",
+   "confidence": "alta",
+   "source": {
+    "entity": "Alcaldía de Manizales - Secretaría de Movilidad",
+    "norm": "Decreto 0402 de 2026 (prorroga el Decreto 0357 de 2026)",
+    "url": "https://centrodeinformacion.manizales.gov.co/wp-content/uploads/2026/11/DEC_-0402-27112026.pdf",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [
+    "moto"
+   ],
+   "rules": [
+    {
+     "types": [
+      "carro"
+     ],
+     "from": "2026-11-03",
+     "to": "2026-12-30",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "06:00",
+       "20:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        1,
+        2
+       ],
+       "2": [
+        3,
+        4
+       ],
+       "3": [
+        5,
+        6
+       ],
+       "4": [
+        7,
+        8
+       ],
+       "5": [
+        9,
+        0
+       ]
+      }
+     },
+     "digit": "last",
+     "skipHolidays": true,
+     "exemptFuels": [
+      "electrico"
+     ],
+     "exemptNote": "Solo los 100 % eléctricos. Los híbridos sí tienen restricción.",
+     "suspended": [
+      [
+       "2026-12-07",
+       "2026-12-07"
+      ],
+      [
+       "2026-12-24",
+       "2026-12-24"
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    "Es una medida temporal que va hasta el 30 de diciembre de 2026, salvo nueva prórroga.",
+    "No aplica en las vías nacionales que atraviesan el municipio, como la Panamericana."
+   ]
+  },
+  {
+   "id": "medellin",
+   "name": "Medellín",
+   "confidence": "alta",
+   "source": {
+    "entity": "Alcaldía de Medellín - Secretaría de Movilidad",
+    "norm": "Decreto 1490 de 2026",
+    "url": "https://www.medellin.gov.co/es/secretaria-de-movilidad/pico-y-placa-medellin-2023-segundo-semestre/",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [
+    {
+     "types": [
+      "carro"
+     ],
+     "from": "2026-08-03",
+     "to": "2027-01-31",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "05:00",
+       "20:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        5,
+        8
+       ],
+       "2": [
+        1,
+        4
+       ],
+       "3": [
+        0,
+        2
+       ],
+       "4": [
+        3,
+        6
+       ],
+       "5": [
+        7,
+        9
+       ]
+      }
+     },
+     "digit": "last",
+     "skipHolidays": true,
+     "exemptFuels": [
+      "electrico",
+      "hibrido",
+      "gas"
+     ],
+     "exemptNote": "",
+     "suspended": []
+    },
+    {
+     "types": [
+      "moto"
+     ],
+     "from": "2026-08-03",
+     "to": "2027-01-31",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "05:00",
+       "20:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        5,
+        8
+       ],
+       "2": [
+        1,
+        4
+       ],
+       "3": [
+        0,
+        2
+       ],
+       "4": [
+        3,
+        6
+       ],
+       "5": [
+        7,
+        9
+       ]
+      }
+     },
+     "digit": "first",
+     "skipHolidays": true,
+     "exemptFuels": [
+      "electrico"
+     ],
+     "exemptNote": "",
+     "suspended": []
+    }
+   ],
+   "notes": [
+    "Hay vías exentas (por ejemplo, Avenida Las Palmas, La Iguaná y el sistema vial del río) y los corregimientos están excluidos.",
+    "Los vehículos a gas, eléctricos e híbridos quedan exentos según el combustible registrado en el RUNT.",
+    "Al 1 de diciembre de 2026 no se ha anunciado la suspensión de fin de año; el año pasado fue del 23 de diciembre al 16 de enero.",
+    "La rotación cambia cada semestre y la medida suele suspenderse a fin de año y en Semana Santa."
+   ]
+  },
+  {
+   "id": "mocoa",
+   "name": "Mocoa",
+   "confidence": "baja",
+   "source": {
+    "entity": "Alcaldía de Mocoa",
+    "norm": "",
+    "url": "",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [],
+   "notes": [
+    "No se encontró ninguna norma de pico y placa, pero no hay confirmación oficial de que no exista."
+   ]
+  },
+  {
+   "id": "monteria",
+   "name": "Montería",
+   "confidence": "baja",
+   "source": {
+    "entity": "Alcaldía de Montería - Secretaría de Tránsito y Transporte",
+    "norm": "",
+    "url": "https://www.monteria.gov.co/documentos/1007/decretos-2026/",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [],
+   "notes": [
+    "No se encontró un decreto de pico y placa por número de placa, pero no hay una confirmación oficial de que no exista. Solo se hallaron jornadas de Día sin Carro y sin Moto."
+   ]
+  },
+  {
+   "id": "neiva",
+   "name": "Neiva",
+   "confidence": "media",
+   "source": {
+    "entity": "Alcaldía de Neiva - Secretaría de Movilidad",
+    "norm": "Decretos 0530 y 0183 de 2024",
+    "url": "https://www.alcaldianeiva.gov.co/Gestion/Normatividad/DECRETO%200530%20DEL%2024-10-2024.PDF",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [
+    "carro",
+    "moto"
+   ],
+   "rules": [],
+   "notes": [
+    "No hay pico y placa por número de placa. Sí hay día sin carro y sin moto, y las motos no pueden circular de 11:00 p. m. a 5:00 a. m."
+   ]
+  },
+  {
+   "id": "palmira",
+   "name": "Palmira",
+   "confidence": "media",
+   "source": {
+    "entity": "Alcaldía de Palmira - Secretaría de Tránsito y Transporte",
+    "norm": "",
+    "url": "https://www.palmira.gov.co/",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [
+    "carro",
+    "moto"
+   ],
+   "rules": [],
+   "notes": [
+    "No se encontró ninguna norma de pico y placa por número de placa."
+   ]
+  },
+  {
+   "id": "pasto",
+   "name": "Pasto",
+   "confidence": "baja",
+   "source": {
+    "entity": "Alcaldía de Pasto - Secretaría de Tránsito y Transporte Municipal",
+    "norm": "Decreto 0175 de 2026",
+    "url": "https://www.pasto.gov.co/index.php/decretos-2026?download=3116388:dec-0175-21-sep-2026",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [],
+   "notes": [
+    "Hay pico y placa de lunes a viernes, de 7:30 a. m. a 7:00 p. m., por último número de placa (Decreto 0175 de 2026). La app no lo calcula porque la rotación va por ciclos y el decreto no dice cuánto dura cada uno.",
+    "Están exentos los vehículos a gas, eléctricos e híbridos. Consulta la programación semanal de la Secretaría de Tránsito."
+   ]
+  },
+  {
+   "id": "pereira",
+   "name": "Pereira",
+   "confidence": "media",
+   "source": {
+    "entity": "Alcaldía de Pereira - Instituto de Movilidad",
+    "norm": "Decreto 540 de 2024",
+    "url": "https://www.pereira.gov.co/publicaciones/11346/pereira-retorna-al-esquema-habitual-de-pico-y-placa-tras-las-medidas-adoptadas-por-la-emergencia/",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [
+    {
+     "types": [
+      "carro"
+     ],
+     "from": "2026-09-28",
+     "to": null,
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "06:00",
+       "20:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        0,
+        1
+       ],
+       "2": [
+        2,
+        3
+       ],
+       "3": [
+        4,
+        5
+       ],
+       "4": [
+        6,
+        7
+       ],
+       "5": [
+        8,
+        9
+       ]
+      }
+     },
+     "digit": "last",
+     "skipHolidays": true,
+     "exemptFuels": [
+      "electrico",
+      "hibrido",
+      "gas"
+     ],
+     "exemptNote": "Exención tomada de una publicación anterior de la Alcaldía; no se reconfirmó en 2026.",
+     "suspended": []
+    },
+    {
+     "types": [
+      "moto"
+     ],
+     "from": "2026-09-28",
+     "to": null,
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "06:00",
+       "20:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        0,
+        1
+       ],
+       "2": [
+        2,
+        3
+       ],
+       "3": [
+        4,
+        5
+       ],
+       "4": [
+        6,
+        7
+       ],
+       "5": [
+        8,
+        9
+       ]
+      }
+     },
+     "digit": "first",
+     "skipHolidays": true,
+     "exemptFuels": [
+      "electrico"
+     ],
+     "exemptNote": "",
+     "suspended": []
+    }
+   ],
+   "notes": [
+    "La rotación se confirmó en el comunicado oficial del 26 de septiembre de 2026; el horario viene de publicaciones oficiales de 2024.",
+    "En años anteriores la medida no se suspendió en diciembre."
+   ]
+  },
+  {
+   "id": "piedecuesta",
+   "name": "Piedecuesta",
+   "confidence": "baja",
+   "source": {
+    "entity": "Alcaldía de Piedecuesta - Secretaría de Tránsito y Movilidad",
+    "norm": "Decreto 001 de 2026",
+    "url": "https://www.alcaldiadepiedecuesta.gov.co/publicaciones/2109/decretos/",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [],
+   "notes": [
+    "Hay pico y placa (Decreto 001 de 2026), pero su texto no pudo leerse. Se reporta la misma rotación de Bucaramanga. Confírmalo con la Secretaría de Tránsito."
+   ]
+  },
+  {
+   "id": "popayan",
+   "name": "Popayán",
+   "confidence": "alta",
+   "source": {
+    "entity": "Alcaldía de Popayán - Secretaría de Tránsito y Transporte",
+    "norm": "Decreto 20261000000355 de 2026",
+    "url": "https://www.popayan.gov.co/NuestraAlcaldia/Normatividad/Decreto_20261000000355_del_09_de_enero_2026.pdf",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [
+    {
+     "types": [
+      "carro",
+      "moto"
+     ],
+     "from": "2026-07-06",
+     "to": "2026-12-31",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "07:00",
+       "20:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        9,
+        0
+       ],
+       "2": [
+        1,
+        2
+       ],
+       "3": [
+        3,
+        4
+       ],
+       "4": [
+        5,
+        6
+       ],
+       "5": [
+        7,
+        8
+       ]
+      }
+     },
+     "digit": "last",
+     "skipHolidays": true,
+     "exemptFuels": [
+      "electrico",
+      "hibrido",
+      "gas"
+     ],
+     "exemptNote": "",
+     "suspended": []
+    }
+   ],
+   "notes": [
+    "La norma prohíbe circular y también parquear en la zona urbana.",
+    "El decreto vence el 31 de diciembre de 2026; falta la norma de 2027."
+   ]
+  },
+  {
+   "id": "quibdo",
+   "name": "Quibdó",
+   "confidence": "baja",
+   "source": {
+    "entity": "Alcaldía de Quibdó - Secretaría de Movilidad",
+    "norm": "Decreto 036 de 2025 (primer semestre de 2025)",
+    "url": "https://www.quibdo-choco.gov.co/",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [],
+   "notes": [
+    "Hay pico y placa en el centro, pero la rotación vigente en 2026 no pudo confirmarse en la fuente oficial (la última norma hallada es del primer semestre de 2025)."
+   ]
+  },
+  {
+   "id": "riohacha",
+   "name": "Riohacha",
+   "confidence": "baja",
+   "source": {
+    "entity": "Alcaldía de Riohacha - Instituto de Tránsito, Transporte y Movilidad Distrital",
+    "norm": "",
+    "url": "",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [
+    "carro"
+   ],
+   "rules": [],
+   "notes": [
+    "Para motos hubo una restricción por placa (Resolución 1391 de 2021) cuya vigencia no pudo confirmarse."
+   ]
+  },
+  {
+   "id": "rionegro",
+   "name": "Rionegro",
+   "confidence": "media",
+   "source": {
+    "entity": "Alcaldía de Rionegro - Secretaría de Movilidad",
+    "norm": "",
+    "url": "",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [
+    "carro",
+    "moto"
+   ],
+   "rules": [],
+   "notes": [
+    "En abril de 2026 la Secretaría de Movilidad informó que no existe decreto de pico y placa y calificó de falsa una imagen que lo anunciaba."
+   ]
+  },
+  {
+   "id": "sabaneta",
+   "name": "Sabaneta",
+   "confidence": "alta",
+   "source": {
+    "entity": "Alcaldía de Sabaneta - Secretaría de Movilidad y Tránsito",
+    "norm": "Decreto 20260282 de 2026",
+    "url": "https://sabaneta.gov.co/files/normas/2026-07-30-06-43-12.pdf",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [
+    {
+     "types": [
+      "carro"
+     ],
+     "from": "2026-08-03",
+     "to": "2027-01-31",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "05:00",
+       "20:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        5,
+        8
+       ],
+       "2": [
+        1,
+        4
+       ],
+       "3": [
+        0,
+        2
+       ],
+       "4": [
+        3,
+        6
+       ],
+       "5": [
+        7,
+        9
+       ]
+      }
+     },
+     "digit": "last",
+     "skipHolidays": true,
+     "exemptFuels": [
+      "electrico",
+      "hibrido",
+      "gas"
+     ],
+     "exemptNote": "La exención se aplica según el combustible registrado en el RUNT.",
+     "suspended": []
+    },
+    {
+     "types": [
+      "moto"
+     ],
+     "from": "2026-08-03",
+     "to": "2027-01-31",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "05:00",
+       "20:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        5,
+        8
+       ],
+       "2": [
+        1,
+        4
+       ],
+       "3": [
+        0,
+        2
+       ],
+       "4": [
+        3,
+        6
+       ],
+       "5": [
+        7,
+        9
+       ]
+      }
+     },
+     "digit": "first",
+     "skipHolidays": true,
+     "exemptFuels": [
+      "electrico"
+     ],
+     "exemptNote": "",
+     "suspended": []
+    }
+   ],
+   "notes": [
+    "Misma rotación de Medellín, con decreto propio. Están exentas la Avenida Regional y la Variante a Caldas.",
+    "La rotación cambia cada semestre y la medida suele suspenderse a fin de año y en Semana Santa."
+   ]
+  },
+  {
+   "id": "san_andres",
+   "name": "San Andrés",
+   "confidence": "baja",
+   "source": {
+    "entity": "Gobernación de San Andrés, Providencia y Santa Catalina - Secretaría de Movilidad",
+    "norm": "",
+    "url": "",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [],
+   "notes": [
+    "No se encontró ninguna norma de pico y placa, pero tampoco una confirmación oficial de que no exista."
+   ]
+  },
+  {
+   "id": "san_jose_del_guaviare",
+   "name": "San José del Guaviare",
+   "confidence": "baja",
+   "source": {
+    "entity": "Alcaldía de San José del Guaviare",
+    "norm": "",
+    "url": "https://www.sanjosedelguaviare-guaviare.gov.co/documentos/453/decretos-2026/",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [],
+   "notes": [
+    "No se encontró ninguna norma de pico y placa, pero no hay confirmación oficial de que no exista."
+   ]
+  },
+  {
+   "id": "santa_marta",
+   "name": "Santa Marta",
+   "confidence": "baja",
+   "source": {
+    "entity": "Alcaldía Distrital de Santa Marta - Secretaría de Movilidad",
+    "norm": "Decreto 213 de 2026, prorrogado por Decreto 542 de 2026",
+    "url": "https://x.com/SantaMartaDTCH/status/2054569366973206655",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [],
+   "notes": [
+    "Hay pico y placa para carros de lunes a viernes por último número de placa (Decreto 213 de 2026). La app no lo calcula porque el horario depende de dónde esté matriculado el vehículo y el detalle no pudo leerse en el decreto.",
+    "Según lo publicado: lunes 1 y 2, martes 3 y 4, miércoles 5 y 6, jueves 7 y 8, viernes 9 y 0. Matriculados en Santa Marta: 7:00 a 9:00 a. m., 11:30 a. m. a 2:00 p. m. y 5:00 a 8:00 p. m. Matriculados fuera: de 7:00 a. m. a 8:00 p. m. Confírmalo con la Secretaría de Movilidad.",
+    "Motos: la vigencia de su restricción (Decreto 453 de 2025) no pudo confirmarse."
+   ]
+  },
+  {
+   "id": "sincelejo",
+   "name": "Sincelejo",
+   "confidence": "media",
+   "source": {
+    "entity": "Alcaldía de Sincelejo - Secretaría de Movilidad",
+    "norm": "",
+    "url": "https://alcaldiadesincelejo.gov.co/NuestraAlcaldia/SaladePrensa/Paginas/EN-ESTE-2026,-SIGUEN-LOS-CONTROLES-EN-EL-%C3%81REA-DE-MOVILIDAD-RESTRINGIDA-Y-CONCETADA-DE-SINCELEJO.aspx",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [
+    "carro",
+    "moto"
+   ],
+   "rules": [],
+   "notes": [
+    "No hay pico y placa por número de placa. Las motos sí tienen prohibido circular en el centro de 7:00 a. m. a 7:00 p. m., todos los días."
+   ]
+  },
+  {
+   "id": "soacha",
+   "name": "Soacha",
+   "confidence": "media",
+   "source": {
+    "entity": "Alcaldía de Soacha",
+    "norm": "",
+    "url": "https://www.alcaldiasoacha.gov.co/",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [
+    "carro",
+    "moto"
+   ],
+   "rules": [],
+   "notes": [
+    "No hay pico y placa urbano por número de placa para particulares.",
+    "En los retornos de puente festivo rige el pico y placa regional para entrar a Bogotá por la Autopista Sur: placas pares de 12:00 m. a 4:00 p. m. e impares de 4:00 a 8:00 p. m. Se anuncia fecha por fecha y la app no lo calcula."
+   ]
+  },
+  {
+   "id": "sogamoso",
+   "name": "Sogamoso",
+   "confidence": "baja",
+   "source": {
+    "entity": "Alcaldía de Sogamoso - INTRASOG",
+    "norm": "",
+    "url": "",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [],
+   "notes": [
+    "No se pudo confirmar en la fuente oficial si hay pico y placa. Las páginas no oficiales se contradicen."
+   ]
+  },
+  {
+   "id": "soledad",
+   "name": "Soledad",
+   "confidence": "baja",
+   "source": {
+    "entity": "Alcaldía de Soledad - Instituto Municipal de Tránsito y Transportes",
+    "norm": "",
+    "url": "https://soledadatlantico.micolombiadigital.gov.co/noticias/transito-de-soledad-no-se-acogera-a-la-iniciativa-de",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [
+    "carro"
+   ],
+   "rules": [],
+   "notes": [
+    "Para motos existe una restricción municipal antigua (Decreto 288 de 2017) cuya vigencia no pudo confirmarse. Consulta al Instituto de Tránsito."
+   ]
+  },
+  {
+   "id": "tulua",
+   "name": "Tuluá",
+   "confidence": "media",
+   "source": {
+    "entity": "Alcaldía de Tuluá",
+    "norm": "",
+    "url": "https://tulua.gov.co/documentos/167/decretos/",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [
+    "carro",
+    "moto"
+   ],
+   "rules": [],
+   "notes": [
+    "No se encontró ninguna norma de pico y placa por número de placa. Hay restricciones nocturnas temporales para motos."
+   ]
+  },
+  {
+   "id": "tunja",
+   "name": "Tunja",
+   "confidence": "baja",
+   "source": {
+    "entity": "Alcaldía Mayor de Tunja - Secretaría de Movilidad",
+    "norm": "Decreto 0399 de 2024",
+    "url": "https://www.tunja-boyaca.gov.co/videos-institucionales/cambio-de-pico-y-placa-en-tunja-2024",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [],
+   "notes": [
+    "Hay pico y placa de lunes a viernes por último número de placa (Decreto 0399 de 2024). La app no lo calcula porque el horario depende de la zona y los números por día no pudieron leerse en el decreto.",
+    "Según lo publicado: lunes 3 y 4, martes 5 y 6, miércoles 7 y 8, jueves 9 y 0, viernes 1 y 2. En el Centro Histórico, de 6:00 a. m. a 8:00 p. m.; en el resto de la ciudad, de 6:00 a 9:00 a. m., 12:00 m. a 2:00 p. m. y 5:00 a 8:00 p. m. Confírmalo con la Secretaría de Movilidad.",
+    "El año pasado la medida se suspendió del 15 de diciembre al 12 de enero."
+   ]
+  },
+  {
+   "id": "valledupar",
+   "name": "Valledupar",
+   "confidence": "media",
+   "source": {
+    "entity": "Alcaldía de Valledupar - Secretaría de Tránsito y Transporte",
+    "norm": "",
+    "url": "https://x.com/AlcaldiaVpar/status/2084596081908670749",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [
+    "carro",
+    "moto"
+   ],
+   "rules": [],
+   "notes": [
+    "En agosto de 2026 la Secretaría de Tránsito desmintió que hubiera pico y placa para carros y motos."
+   ]
+  },
+  {
+   "id": "villavicencio",
+   "name": "Villavicencio",
+   "confidence": "media",
+   "source": {
+    "entity": "Alcaldía de Villavicencio - Secretaría de Movilidad",
+    "norm": "Decreto 015 de 2026",
+    "url": "https://villavicencio.gov.co/con-jornadas-pedagogicas-inicio-el-pico-y-placa-2026-para-vehiculos-particulares-en-villavicencio/",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [
+    {
+     "types": [
+      "carro"
+     ],
+     "from": "2026-01-26",
+     "to": "2026-12-22",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "windows": [
+      [
+       "06:30",
+       "09:30"
+      ],
+      [
+       "17:00",
+       "20:00"
+      ]
+     ],
+     "scheme": {
+      "kind": "weekday",
+      "days": {
+       "1": [
+        5,
+        6
+       ],
+       "2": [
+        7,
+        8
+       ],
+       "3": [
+        9,
+        0
+       ],
+       "4": [
+        1,
+        2
+       ],
+       "5": [
+        3,
+        4
+       ]
+      }
+     },
+     "digit": "last",
+     "skipHolidays": null,
+     "exemptFuels": [],
+     "exemptNote": "",
+     "suspended": []
+    }
+   ],
+   "notes": [
+    "Rige solo dentro del polígono de restricción; se puede circular por las vías que lo delimitan.",
+    "La norma vence el 22 de diciembre de 2026 y aún no se ha anunciado la de 2027.",
+    "Motos: la nota oficial no las menciona; no pudo confirmarse si tienen medida.",
+    "Las excepciones se tramitan como permiso de circulación ante la Secretaría de Movilidad."
+   ]
+  },
+  {
+   "id": "yopal",
+   "name": "Yopal",
+   "confidence": "baja",
+   "source": {
+    "entity": "Alcaldía de Yopal - Secretaría de Movilidad",
+    "norm": "",
+    "url": "https://www.yopal-casanare.gov.co/",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [],
+   "notes": [
+    "No se encontró un decreto de pico y placa para particulares, pero no hay confirmación oficial de que no exista."
+   ]
+  },
+  {
+   "id": "yumbo",
+   "name": "Yumbo",
+   "confidence": "media",
+   "source": {
+    "entity": "Alcaldía de Yumbo",
+    "norm": "",
+    "url": "https://www.yumbo.gov.co/documentos/2225/2026/",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [
+    "carro",
+    "moto"
+   ],
+   "rules": [],
+   "notes": [
+    "No se encontró ninguna norma de pico y placa. Al entrar a Cali aplica el pico y placa de Cali."
+   ]
+  },
+  {
+   "id": "zipaquira",
+   "name": "Zipaquirá",
+   "confidence": "baja",
+   "source": {
+    "entity": "Alcaldía de Zipaquirá",
+    "norm": "",
+    "url": "",
+    "verifiedAt": "2026-12-01"
+   },
+   "noMeasureTypes": [],
+   "rules": [],
+   "notes": [
+    "No se encontró un decreto de pico y placa para particulares, pero no hay confirmación oficial de que no exista."
+   ]
+  }
+ ]
+}
