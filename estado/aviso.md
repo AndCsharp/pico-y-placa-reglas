@@ -2,9 +2,17 @@ Ciudades de pico y placa que necesitan revisión. Para cada una, abre la fuente 
 
 ## La página oficial cambió
 
+- **Bogotá** (desde 2026-12-03)
+  - https://bogota.gov.co/mi-ciudad/movilidad
+- **Cúcuta** (desde 2026-12-03)
+  - https://cucuta.gov.co/
+- **Ibagué** (desde 2026-12-03)
+  - https://ibague.gov.co/portal/index.php
 - **Jamundí** (desde 2026-12-02)
   - https://www.jamundi.gov.co/Transparencia/Paginas/Decretos-Municipales.aspx
+- **Yumbo** (desde 2026-12-03)
+  - https://www.yumbo.gov.co/documentos/2225/2026/
 
 ## Regla que vence en los próximos 15 días
 
-- **Cartagena (carros)**: vence el 2026-12-10 (faltan 8 días)
+- **Cartagena (carros)**: vence el 2026-12-10 (faltan 7 días)

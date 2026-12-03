@@ -1,9 +1,37 @@
 {
+ "bogota": {
+  "name": "Bogotá",
+  "since": "2026-12-03",
+  "urls": [
+   "https://bogota.gov.co/mi-ciudad/movilidad"
+  ]
+ },
+ "cucuta": {
+  "name": "Cúcuta",
+  "since": "2026-12-03",
+  "urls": [
+   "https://cucuta.gov.co/"
+  ]
+ },
+ "ibague": {
+  "name": "Ibagué",
+  "since": "2026-12-03",
+  "urls": [
+   "https://ibague.gov.co/portal/index.php"
+  ]
+ },
  "jamundi": {
   "name": "Jamundí",
   "since": "2026-12-02",
   "urls": [
    "https://www.jamundi.gov.co/Transparencia/Paginas/Decretos-Municipales.aspx"
+  ]
+ },
+ "yumbo": {
+  "name": "Yumbo",
+  "since": "2026-12-03",
+  "urls": [
+   "https://www.yumbo.gov.co/documentos/2225/2026/"
   ]
  }
 }
