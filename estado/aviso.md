@@ -15,4 +15,4 @@ Ciudades de pico y placa que necesitan revisión. Para cada una, abre la fuente 
 
 ## Regla que vence en los próximos 15 días
 
-- **Cartagena (carros)**: vence el 2026-12-10 (faltan 7 días)
+- **Cartagena (carros)**: vence el 2026-12-10 (faltan 6 días)
