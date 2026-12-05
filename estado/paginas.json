@@ -1,16 +1,16 @@
 {
  "https://alcaldiadesincelejo.gov.co/NuestraAlcaldia/SaladePrensa/Paginas/EN-ESTE-2026,-SIGUEN-LOS-CONTROLES-EN-EL-%C3%81REA-DE-MOVILIDAD-RESTRINGIDA-Y-CONCETADA-DE-SINCELEJO.aspx": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "sincelejo"
   ],
-  "error": "",
+  "error": "URLError",
   "hash": "f04eca3c216b6528290c219a7e5e62e02ad1f45fdca6fd2ef9fa008ef777ce77",
   "size": 754,
-  "status": "ok"
+  "status": "error"
  },
  "https://armenia.gov.co/": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "armenia"
   ],
@@ -20,7 +20,7 @@
   "status": "bloqueada"
  },
  "https://armenia.gov.co/se-extiende-por-6-meses-medida-de-pico-y-placa-para-mitigar-impactos-de-obras-y-mejorar-la-movilidad": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "armenia"
   ],
@@ -30,7 +30,7 @@
   "status": "bloqueada"
  },
  "https://barranquilla.gov.co/transito/institucional/normatividad": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "barranquilla"
   ],
@@ -40,18 +40,18 @@
   "status": "bloqueada"
  },
  "https://bogota.gov.co/mi-ciudad/movilidad": {
-  "changedAt": "2026-12-04",
-  "checkedAt": "2026-12-04",
+  "changedAt": "2026-12-05",
+  "checkedAt": "2026-12-05",
   "cities": [
    "bogota"
   ],
   "error": "",
-  "hash": "1aa217a23a095d44b9582ead03d1334e83b8ee523b29609c1c0a384f437be97f",
-  "size": 530,
+  "hash": "8e766c56f4b17e663c230c8ada07c3b0ed671c408d61c8d068b62f94f1e283a7",
+  "size": 427,
   "status": "ok"
  },
  "https://centrodeinformacion.manizales.gov.co/wp-content/uploads/2026/11/DEC_-0402-27112026.pdf": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "manizales"
   ],
@@ -62,7 +62,7 @@
  },
  "https://chia-cundinamarca.gov.co/2025/DECRETOS/DECRETO%20137%20de%202025.pdf": {
   "changedAt": "2026-12-02",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "chia"
   ],
@@ -72,18 +72,18 @@
   "status": "ok"
  },
  "https://cucuta.gov.co/": {
-  "changedAt": "2026-12-04",
-  "checkedAt": "2026-12-04",
+  "changedAt": "2026-12-05",
+  "checkedAt": "2026-12-05",
   "cities": [
    "cucuta"
   ],
   "error": "",
-  "hash": "f75d1562e54cc016e1a8cec3c7dab7a2a58a452af59ff06b7a2be21a9570dc91",
-  "size": 180,
+  "hash": "2b16cc339ed36b3e1c50a177d6c4892580713bbabf4892421bc29742a84f4c37",
+  "size": 194,
   "status": "ok"
  },
  "https://cucuta.gov.co/comenzo-a-regir-nuevo-decreto-que-regula-el-pico-y-placa-y-placa-dia-en-cucuta/": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "cucuta"
   ],
@@ -94,7 +94,7 @@
  },
  "https://ibague.gov.co/portal/index.php": {
   "changedAt": "2026-12-03",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "ibague"
   ],
@@ -104,7 +104,7 @@
   "status": "ok"
  },
  "https://sabaneta.gov.co/files/normas/2026-07-30-06-43-12.pdf": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "sabaneta"
   ],
@@ -114,7 +114,7 @@
   "status": "ok"
  },
  "https://soledadatlantico.micolombiadigital.gov.co/noticias/transito-de-soledad-no-se-acogera-a-la-iniciativa-de": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "soledad"
   ],
@@ -124,7 +124,7 @@
   "status": "sin_texto"
  },
  "https://transitobucaramanga.gov.co/consulta_resoluciones_DTB/uploads/RESOLUCION-854-2025-PICOYPLACA.pdf": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "bucaramanga"
   ],
@@ -134,7 +134,7 @@
   "status": "ok"
  },
  "https://transitobucaramanga.gov.co/dtb/atencion-y-servicios-a-la-ciudadania/pico-y-placa": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "bucaramanga"
   ],
@@ -144,7 +144,7 @@
   "status": "ok"
  },
  "https://tulua.gov.co/documentos/167/decretos/": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "tulua"
   ],
@@ -154,7 +154,7 @@
   "status": "ok"
  },
  "https://villavicencio.gov.co/con-jornadas-pedagogicas-inicio-el-pico-y-placa-2026-para-vehiculos-particulares-en-villavicencio/": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "villavicencio"
   ],
@@ -164,7 +164,7 @@
   "status": "ok"
  },
  "https://www.alcaldiadepiedecuesta.gov.co/publicaciones/2109/decretos/": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "piedecuesta"
   ],
@@ -174,27 +174,27 @@
   "status": "ok"
  },
  "https://www.alcaldianeiva.gov.co/Gestion/Normatividad/DECRETO%200530%20DEL%2024-10-2024.PDF": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "neiva"
   ],
-  "error": "",
+  "error": "URLError",
   "hash": "49ae9cdc8d7d3e5d88124eb05248cbace030dd5472778ef02691b9feaee74c8d",
   "size": 3722761,
-  "status": "ok"
+  "status": "error"
  },
  "https://www.alcaldiasoacha.gov.co/": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "soacha"
   ],
-  "error": "",
+  "error": "URLError",
   "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "size": 0,
-  "status": "sin_texto"
+  "status": "error"
  },
  "https://www.barrancabermeja.gov.co/publicaciones/59/noticias/": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "barrancabermeja"
   ],
@@ -204,7 +204,7 @@
   "status": "ok"
  },
  "https://www.buenaventura.gov.co/articulos/pico-y-placa": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "buenaventura"
   ],
@@ -214,7 +214,7 @@
   "status": "ok"
  },
  "https://www.cali.gov.co/boletines/publicaciones/193096/pico-y-placa-rota-en-cali-para-el-segundo-semestre-de-2026-nueva-medida-rige-desde-el-1-de-julio/": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "cali"
   ],
@@ -224,7 +224,7 @@
   "status": "bloqueada"
  },
  "https://www.cali.gov.co/movilidad/": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "cali"
   ],
@@ -234,7 +234,7 @@
   "status": "bloqueada"
  },
  "https://www.cartagena.gov.co/noticias/nuevo-rotacion-pico-placa-para-motos-vehiculos-particulares-cartagena": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "cartagena"
   ],
@@ -244,7 +244,7 @@
   "status": "bloqueada"
  },
  "https://www.dosquebradas.gov.co/web/dosquebradas/ciudad/sala-de-prensa/noticias/303-vigencia-2026/10128-dosquebradas-retoma-desde-este-lunes-el-pico-y-placa-tradicional": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "dosquebradas"
   ],
@@ -254,7 +254,7 @@
   "status": "ok"
  },
  "https://www.floridablanca.gov.co/publicaciones/1872/proxima-semana-dia-sin-carro-y-rota-pico-y-placa/": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "floridablanca"
   ],
@@ -264,17 +264,17 @@
   "status": "ok"
  },
  "https://www.giron-santander.gov.co/": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "giron"
   ],
-  "error": "",
+  "error": "URLError",
   "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "size": 0,
-  "status": "sin_texto"
+  "status": "error"
  },
  "https://www.guadalajaradebuga-valle.gov.co/": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "buga"
   ],
@@ -284,7 +284,7 @@
   "status": "sin_texto"
  },
  "https://www.ipiales-narino.gov.co/": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "ipiales"
   ],
@@ -295,17 +295,17 @@
  },
  "https://www.jamundi.gov.co/Transparencia/Paginas/Decretos-Municipales.aspx": {
   "changedAt": "2026-12-02",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "jamundi"
   ],
-  "error": "",
+  "error": "URLError",
   "hash": "05816e2dbab65d59240f39342a51351374f988e46ed7cbc7a22aaf1189d469c8",
   "size": 101,
-  "status": "ok"
+  "status": "error"
  },
  "https://www.medellin.gov.co/es/sala-de-prensa/noticias/": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "medellin"
   ],
@@ -315,7 +315,7 @@
   "status": "ok"
  },
  "https://www.medellin.gov.co/es/secretaria-de-movilidad/pico-y-placa-medellin-2023-segundo-semestre/": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "medellin"
   ],
@@ -325,7 +325,7 @@
   "status": "ok"
  },
  "https://www.metropol.gov.co/Paginas/Noticias/Nueva%20rotacion%20del%20Pico%20y%20Placa%20en%20Medellin%20y%20el%20Valle%20de%20Aburra%202026.aspx": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "barbosa",
    "bello",
@@ -341,7 +341,7 @@
   "status": "ok"
  },
  "https://www.monteria.gov.co/documentos/1007/decretos-2026/": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "monteria"
   ],
@@ -351,7 +351,7 @@
   "status": "ok"
  },
  "https://www.movilidadbogota.gov.co/pico-y-placa": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "bogota"
   ],
@@ -361,7 +361,7 @@
   "status": "ok"
  },
  "https://www.palmira.gov.co/": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "palmira"
   ],
@@ -371,7 +371,7 @@
   "status": "bloqueada"
  },
  "https://www.pasto.gov.co/index.php/decretos-2026?download=3116388:dec-0175-21-sep-2026": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "pasto"
   ],
@@ -381,7 +381,7 @@
   "status": "ok"
  },
  "https://www.pereira.gov.co/publicaciones/11346/pereira-retorna-al-esquema-habitual-de-pico-y-placa-tras-las-medidas-adoptadas-por-la-emergencia/": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "pereira"
   ],
@@ -391,27 +391,27 @@
   "status": "ok"
  },
  "https://www.popayan.gov.co/NuestraAlcaldia/Normatividad/Decreto_20261000000355_del_09_de_enero_2026.pdf": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "popayan"
   ],
-  "error": "",
+  "error": "URLError",
   "hash": "2bc5c0e40c2c3406142dfb9b2420943d31407e528681975992435c02d8bd8128",
   "size": 1730240,
-  "status": "ok"
+  "status": "error"
  },
  "https://www.quibdo-choco.gov.co/": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "quibdo"
   ],
-  "error": "",
+  "error": "URLError",
   "hash": "a7547985f12203081b33fd57e513ef7554a33a753a8fbe045f8cc03ed90ce942",
   "size": 170,
-  "status": "ok"
+  "status": "error"
  },
  "https://www.sanjosedelguaviare-guaviare.gov.co/documentos/453/decretos-2026/": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "san_jose_del_guaviare"
   ],
@@ -421,7 +421,7 @@
   "status": "ok"
  },
  "https://www.transitoitagui.gov.co/wp-content/uploads/2026/08/decreto_1011_-2026_picoyplaca.pdf": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "itagui"
   ],
@@ -431,7 +431,7 @@
   "status": "ok"
  },
  "https://www.tunja-boyaca.gov.co/videos-institucionales/cambio-de-pico-y-placa-en-tunja-2024": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "tunja"
   ],
@@ -441,7 +441,7 @@
   "status": "sin_texto"
  },
  "https://www.yopal-casanare.gov.co/": {
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "cities": [
    "yopal"
   ],
@@ -451,14 +451,14 @@
   "status": "sin_texto"
  },
  "https://www.yumbo.gov.co/documentos/2225/2026/": {
-  "changedAt": "2026-12-03",
-  "checkedAt": "2026-12-04",
+  "changedAt": "2026-12-05",
+  "checkedAt": "2026-12-05",
   "cities": [
    "yumbo"
   ],
   "error": "",
-  "hash": "81b5fb2fc367c74f5792f2a2c7aca6b1f30813bc061a135f59f58c5f3d5d2583",
-  "size": 1060,
+  "hash": "35a1b26f245592a564b346d8d4e9a9947ef2a84c6e6b138d787b00d3b3d6cbfd",
+  "size": 826,
   "status": "ok"
  }
 }
