@@ -27,6 +27,13 @@
    "https://www.jamundi.gov.co/Transparencia/Paginas/Decretos-Municipales.aspx"
   ]
  },
+ "monteria": {
+  "name": "Montería",
+  "since": "2026-12-07",
+  "urls": [
+   "https://www.monteria.gov.co/documentos/1007/decretos-2026/"
+  ]
+ },
  "yumbo": {
   "name": "Yumbo",
   "since": "2026-12-03",
