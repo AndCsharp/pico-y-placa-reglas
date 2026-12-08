@@ -17,11 +17,5 @@ Ciudades de pico y placa que necesitan revisión. Para cada una, abre la fuente 
 
 ## Regla que vence en los próximos 15 días
 
-- **Cartagena (carros)**: vence el 2026-12-10 (faltan 3 días)
-- **Villavicencio (carros)**: vence el 2026-12-22 (faltan 15 días)
-
-## Revisión manual de los lunes
-
-El vigilante no puede leer las páginas de estas ciudades; conviene mirarlas a mano:
-
-Armenia, Barranquilla, Buga, Cali, Cartagena, Girón, Ipiales, Palmira, Soacha, Soledad, Tunja, Yopal.
+- **Cartagena (carros)**: vence el 2026-12-10 (faltan 2 días)
+- **Villavicencio (carros)**: vence el 2026-12-22 (faltan 14 días)
