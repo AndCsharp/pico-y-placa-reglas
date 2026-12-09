@@ -4,6 +4,7 @@ Ciudades de pico y placa que necesitan revisión. Para cada una, abre la fuente 
 
 - **Bogotá** (desde 2026-12-03)
   - https://bogota.gov.co/mi-ciudad/movilidad
+  - https://www.movilidadbogota.gov.co/pico-y-placa
 - **Cúcuta** (desde 2026-12-03)
   - https://cucuta.gov.co/
 - **Ibagué** (desde 2026-12-03)
@@ -17,5 +18,5 @@ Ciudades de pico y placa que necesitan revisión. Para cada una, abre la fuente 
 
 ## Regla que vence en los próximos 15 días
 
-- **Cartagena (carros)**: vence el 2026-12-10 (faltan 2 días)
-- **Villavicencio (carros)**: vence el 2026-12-22 (faltan 14 días)
+- **Cartagena (carros)**: vence el 2026-12-10 (faltan 1 días)
+- **Villavicencio (carros)**: vence el 2026-12-22 (faltan 13 días)
