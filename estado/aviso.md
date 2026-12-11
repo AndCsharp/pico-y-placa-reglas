@@ -16,7 +16,10 @@ Ciudades de pico y placa que necesitan revisión. Para cada una, abre la fuente 
 - **Yumbo** (desde 2026-12-03)
   - https://www.yumbo.gov.co/documentos/2225/2026/
 
+## Regla vencida: la app muestra "norma por confirmar"
+
+- **Cartagena (carros)**: venció el 2026-12-10
+
 ## Regla que vence en los próximos 15 días
 
-- **Cartagena (carros)**: vence el 2026-12-10 (faltan 1 días)
-- **Villavicencio (carros)**: vence el 2026-12-22 (faltan 13 días)
+- **Villavicencio (carros)**: vence el 2026-12-22 (faltan 11 días)
