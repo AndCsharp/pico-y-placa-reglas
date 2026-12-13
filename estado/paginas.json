@@ -4,10 +4,10 @@
   "cities": [
    "sincelejo"
   ],
-  "error": "URLError",
+  "error": "",
   "hash": "f04eca3c216b6528290c219a7e5e62e02ad1f45fdca6fd2ef9fa008ef777ce77",
   "size": 754,
-  "status": "error"
+  "status": "ok"
  },
  "https://armenia.gov.co/": {
   "checkedAt": "2026-12-13",
@@ -78,8 +78,8 @@
    "cucuta"
   ],
   "error": "",
-  "hash": "6cea8e3b21e43915890cd195a2bf56ea04edc6c4d4be965e74ebe6f48a1aad4a",
-  "size": 191,
+  "hash": "dc029f4c51e7cf4728fa7a05c0bde4b5e4d8df7031aa98239a3765ebbfd00fad",
+  "size": 192,
   "status": "ok"
  },
  "https://cucuta.gov.co/comenzo-a-regir-nuevo-decreto-que-regula-el-pico-y-placa-y-placa-dia-en-cucuta/": {
@@ -89,8 +89,8 @@
   ],
   "error": "",
   "hash": "438cab6d2f93dc89b2796d87dfebf4b0233be65f1e05d13375b49bdd6a419a33",
-  "size": 2344,
-  "status": "ok"
+  "size": 2363,
+  "status": "inestable"
  },
  "https://ibague.gov.co/portal/index.php": {
   "changedAt": "2026-12-03",
@@ -178,20 +178,20 @@
   "cities": [
    "neiva"
   ],
-  "error": "URLError",
+  "error": "",
   "hash": "49ae9cdc8d7d3e5d88124eb05248cbace030dd5472778ef02691b9feaee74c8d",
   "size": 3722761,
-  "status": "error"
+  "status": "ok"
  },
  "https://www.alcaldiasoacha.gov.co/": {
   "checkedAt": "2026-12-13",
   "cities": [
    "soacha"
   ],
-  "error": "URLError",
+  "error": "",
   "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "size": 0,
-  "status": "error"
+  "status": "sin_texto"
  },
  "https://www.barrancabermeja.gov.co/publicaciones/59/noticias/": {
   "checkedAt": "2026-12-13",
@@ -268,10 +268,10 @@
   "cities": [
    "giron"
   ],
-  "error": "URLError",
+  "error": "",
   "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "size": 0,
-  "status": "error"
+  "status": "sin_texto"
  },
  "https://www.guadalajaradebuga-valle.gov.co/": {
   "checkedAt": "2026-12-13",
@@ -299,10 +299,10 @@
   "cities": [
    "jamundi"
   ],
-  "error": "URLError",
+  "error": "",
   "hash": "05816e2dbab65d59240f39342a51351374f988e46ed7cbc7a22aaf1189d469c8",
   "size": 101,
-  "status": "error"
+  "status": "ok"
  },
  "https://www.medellin.gov.co/es/sala-de-prensa/noticias/": {
   "checkedAt": "2026-12-13",
@@ -357,10 +357,10 @@
   "cities": [
    "bogota"
   ],
-  "error": "RemoteDisconnected",
+  "error": "",
   "hash": "15b5f7c16a7ff0f12d4c0144ac7155cc5af7a5c8df7b7b9d861ea7678ac1e195",
   "size": 3143,
-  "status": "error"
+  "status": "ok"
  },
  "https://www.palmira.gov.co/": {
   "checkedAt": "2026-12-13",
@@ -397,20 +397,20 @@
   "cities": [
    "popayan"
   ],
-  "error": "URLError",
+  "error": "",
   "hash": "2bc5c0e40c2c3406142dfb9b2420943d31407e528681975992435c02d8bd8128",
   "size": 1730240,
-  "status": "error"
+  "status": "ok"
  },
  "https://www.quibdo-choco.gov.co/": {
   "checkedAt": "2026-12-13",
   "cities": [
    "quibdo"
   ],
-  "error": "URLError",
+  "error": "",
   "hash": "a7547985f12203081b33fd57e513ef7554a33a753a8fbe045f8cc03ed90ce942",
   "size": 170,
-  "status": "error"
+  "status": "ok"
  },
  "https://www.sanjosedelguaviare-guaviare.gov.co/documentos/453/decretos-2026/": {
   "checkedAt": "2026-12-13",
