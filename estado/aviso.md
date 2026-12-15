@@ -22,4 +22,5 @@ Ciudades de pico y placa que necesitan revisión. Para cada una, abre la fuente 
 
 ## Regla que vence en los próximos 15 días
 
-- **Villavicencio (carros)**: vence el 2026-12-22 (faltan 9 días)
+- **Villavicencio (carros)**: vence el 2026-12-22 (faltan 7 días)
+- **Manizales (carros)**: vence el 2026-12-30 (faltan 15 días)
