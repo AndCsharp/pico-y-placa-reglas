@@ -4,10 +4,10 @@
   "cities": [
    "sincelejo"
   ],
-  "error": "",
+  "error": "URLError",
   "hash": "f04eca3c216b6528290c219a7e5e62e02ad1f45fdca6fd2ef9fa008ef777ce77",
   "size": 754,
-  "status": "ok"
+  "status": "error"
  },
  "https://armenia.gov.co/": {
   "checkedAt": "2026-12-16",
@@ -93,14 +93,14 @@
   "status": "ok"
  },
  "https://ibague.gov.co/portal/index.php": {
-  "changedAt": "2026-12-03",
+  "changedAt": "2026-12-16",
   "checkedAt": "2026-12-16",
   "cities": [
    "ibague"
   ],
   "error": "",
-  "hash": "2f8c394aaa2a9e2056582ee06a36d5020b6cc068753012f520155c702ef41b32",
-  "size": 12,
+  "hash": "ceff801182d9898fb5091db495b8333f81e1621e72b5a93987fa4cfdc0d3f099",
+  "size": 87,
   "status": "ok"
  },
  "https://sabaneta.gov.co/files/normas/2026-07-30-06-43-12.pdf": {
@@ -128,20 +128,20 @@
   "cities": [
    "bucaramanga"
   ],
-  "error": "HTTP 406",
+  "error": "",
   "hash": "67bec99c8eb0e1eb0a9ea66fb55a97616c2243a873f415c92022fbf6585fb3af",
   "size": 7808516,
-  "status": "error"
+  "status": "ok"
  },
  "https://transitobucaramanga.gov.co/dtb/atencion-y-servicios-a-la-ciudadania/pico-y-placa": {
   "checkedAt": "2026-12-16",
   "cities": [
    "bucaramanga"
   ],
-  "error": "HTTP 406",
+  "error": "",
   "hash": "e6627e59080b4fb7e7a325110bc983bccc92384388d65aefda3d5f4731dfd194",
   "size": 2976,
-  "status": "error"
+  "status": "ok"
  },
  "https://tulua.gov.co/documentos/167/decretos/": {
   "checkedAt": "2026-12-16",
@@ -178,20 +178,20 @@
   "cities": [
    "neiva"
   ],
-  "error": "",
+  "error": "URLError",
   "hash": "49ae9cdc8d7d3e5d88124eb05248cbace030dd5472778ef02691b9feaee74c8d",
   "size": 3722761,
-  "status": "ok"
+  "status": "error"
  },
  "https://www.alcaldiasoacha.gov.co/": {
   "checkedAt": "2026-12-16",
   "cities": [
    "soacha"
   ],
-  "error": "",
+  "error": "URLError",
   "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "size": 0,
-  "status": "sin_texto"
+  "status": "error"
  },
  "https://www.barrancabermeja.gov.co/publicaciones/59/noticias/": {
   "checkedAt": "2026-12-16",
@@ -268,10 +268,10 @@
   "cities": [
    "giron"
   ],
-  "error": "",
+  "error": "URLError",
   "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "size": 0,
-  "status": "sin_texto"
+  "status": "error"
  },
  "https://www.guadalajaradebuga-valle.gov.co/": {
   "checkedAt": "2026-12-16",
@@ -299,10 +299,10 @@
   "cities": [
    "jamundi"
   ],
-  "error": "",
+  "error": "URLError",
   "hash": "05816e2dbab65d59240f39342a51351374f988e46ed7cbc7a22aaf1189d469c8",
   "size": 101,
-  "status": "ok"
+  "status": "error"
  },
  "https://www.medellin.gov.co/es/sala-de-prensa/noticias/": {
   "checkedAt": "2026-12-16",
@@ -357,10 +357,10 @@
   "cities": [
    "bogota"
   ],
-  "error": "",
+  "error": "RemoteDisconnected",
   "hash": "15b5f7c16a7ff0f12d4c0144ac7155cc5af7a5c8df7b7b9d861ea7678ac1e195",
   "size": 3143,
-  "status": "ok"
+  "status": "error"
  },
  "https://www.palmira.gov.co/": {
   "checkedAt": "2026-12-16",
@@ -397,20 +397,20 @@
   "cities": [
    "popayan"
   ],
-  "error": "",
+  "error": "URLError",
   "hash": "2bc5c0e40c2c3406142dfb9b2420943d31407e528681975992435c02d8bd8128",
   "size": 1730240,
-  "status": "ok"
+  "status": "error"
  },
  "https://www.quibdo-choco.gov.co/": {
   "checkedAt": "2026-12-16",
   "cities": [
    "quibdo"
   ],
-  "error": "",
+  "error": "URLError",
   "hash": "a7547985f12203081b33fd57e513ef7554a33a753a8fbe045f8cc03ed90ce942",
   "size": 170,
-  "status": "ok"
+  "status": "error"
  },
  "https://www.sanjosedelguaviare-guaviare.gov.co/documentos/453/decretos-2026/": {
   "checkedAt": "2026-12-16",
