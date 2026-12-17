@@ -13,6 +13,8 @@ Ciudades de pico y placa que necesitan revisión. Para cada una, abre la fuente 
   - https://www.jamundi.gov.co/Transparencia/Paginas/Decretos-Municipales.aspx
 - **Montería** (desde 2026-12-07)
   - https://www.monteria.gov.co/documentos/1007/decretos-2026/
+- **San José del Guaviare** (desde 2026-12-17)
+  - https://www.sanjosedelguaviare-guaviare.gov.co/documentos/453/decretos-2026/
 - **Yumbo** (desde 2026-12-03)
   - https://www.yumbo.gov.co/documentos/2225/2026/
 
@@ -22,16 +24,16 @@ Ciudades de pico y placa que necesitan revisión. Para cada una, abre la fuente 
 
 ## Regla que vence en los próximos 15 días
 
-- **Villavicencio (carros)**: vence el 2026-12-22 (faltan 6 días)
-- **Manizales (carros)**: vence el 2026-12-30 (faltan 14 días)
-- **Armenia (carros)**: vence el 2026-12-31 (faltan 15 días)
-- **Armenia (motos)**: vence el 2026-12-31 (faltan 15 días)
-- **Bucaramanga (carros)**: vence el 2026-12-31 (faltan 15 días)
-- **Bucaramanga (motos)**: vence el 2026-12-31 (faltan 15 días)
-- **Buenaventura (carros)**: vence el 2026-12-31 (faltan 15 días)
-- **Cali (carros)**: vence el 2026-12-31 (faltan 15 días)
-- **Floridablanca (carros)**: vence el 2026-12-31 (faltan 15 días)
-- **Floridablanca (motos)**: vence el 2026-12-31 (faltan 15 días)
-- **Ibagué (carros)**: vence el 2026-12-31 (faltan 15 días)
-- **Popayán (carros)**: vence el 2026-12-31 (faltan 15 días)
-- **Popayán (motos)**: vence el 2026-12-31 (faltan 15 días)
+- **Villavicencio (carros)**: vence el 2026-12-22 (faltan 5 días)
+- **Manizales (carros)**: vence el 2026-12-30 (faltan 13 días)
+- **Armenia (carros)**: vence el 2026-12-31 (faltan 14 días)
+- **Armenia (motos)**: vence el 2026-12-31 (faltan 14 días)
+- **Bucaramanga (carros)**: vence el 2026-12-31 (faltan 14 días)
+- **Bucaramanga (motos)**: vence el 2026-12-31 (faltan 14 días)
+- **Buenaventura (carros)**: vence el 2026-12-31 (faltan 14 días)
+- **Cali (carros)**: vence el 2026-12-31 (faltan 14 días)
+- **Floridablanca (carros)**: vence el 2026-12-31 (faltan 14 días)
+- **Floridablanca (motos)**: vence el 2026-12-31 (faltan 14 días)
+- **Ibagué (carros)**: vence el 2026-12-31 (faltan 14 días)
+- **Popayán (carros)**: vence el 2026-12-31 (faltan 14 días)
+- **Popayán (motos)**: vence el 2026-12-31 (faltan 14 días)
