@@ -24,16 +24,22 @@ Ciudades de pico y placa que necesitan revisión. Para cada una, abre la fuente 
 
 ## Regla que vence en los próximos 15 días
 
-- **Villavicencio (carros)**: vence el 2026-12-22 (faltan 2 días)
-- **Manizales (carros)**: vence el 2026-12-30 (faltan 10 días)
-- **Armenia (carros)**: vence el 2026-12-31 (faltan 11 días)
-- **Armenia (motos)**: vence el 2026-12-31 (faltan 11 días)
-- **Bucaramanga (carros)**: vence el 2026-12-31 (faltan 11 días)
-- **Bucaramanga (motos)**: vence el 2026-12-31 (faltan 11 días)
-- **Buenaventura (carros)**: vence el 2026-12-31 (faltan 11 días)
-- **Cali (carros)**: vence el 2026-12-31 (faltan 11 días)
-- **Floridablanca (carros)**: vence el 2026-12-31 (faltan 11 días)
-- **Floridablanca (motos)**: vence el 2026-12-31 (faltan 11 días)
-- **Ibagué (carros)**: vence el 2026-12-31 (faltan 11 días)
-- **Popayán (carros)**: vence el 2026-12-31 (faltan 11 días)
-- **Popayán (motos)**: vence el 2026-12-31 (faltan 11 días)
+- **Villavicencio (carros)**: vence el 2026-12-22 (faltan 1 días)
+- **Manizales (carros)**: vence el 2026-12-30 (faltan 9 días)
+- **Armenia (carros)**: vence el 2026-12-31 (faltan 10 días)
+- **Armenia (motos)**: vence el 2026-12-31 (faltan 10 días)
+- **Bucaramanga (carros)**: vence el 2026-12-31 (faltan 10 días)
+- **Bucaramanga (motos)**: vence el 2026-12-31 (faltan 10 días)
+- **Buenaventura (carros)**: vence el 2026-12-31 (faltan 10 días)
+- **Cali (carros)**: vence el 2026-12-31 (faltan 10 días)
+- **Floridablanca (carros)**: vence el 2026-12-31 (faltan 10 días)
+- **Floridablanca (motos)**: vence el 2026-12-31 (faltan 10 días)
+- **Ibagué (carros)**: vence el 2026-12-31 (faltan 10 días)
+- **Popayán (carros)**: vence el 2026-12-31 (faltan 10 días)
+- **Popayán (motos)**: vence el 2026-12-31 (faltan 10 días)
+
+## Revisión manual de los lunes
+
+El vigilante no puede leer las páginas de estas ciudades; conviene mirarlas a mano:
+
+Armenia, Barranquilla, Buga, Cali, Cartagena, Girón, Ipiales, Jamundí, Neiva, Palmira, Popayán, Quibdó, Sincelejo, Soacha, Soledad, Tunja, Yopal.
