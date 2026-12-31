@@ -21,19 +21,19 @@ Ciudades de pico y placa que necesitan revisión. Para cada una, abre la fuente 
 ## Regla vencida: la app muestra "norma por confirmar"
 
 - **Cartagena (carros)**: venció el 2026-12-10
+- **Manizales (carros)**: venció el 2026-12-30
 - **Villavicencio (carros)**: venció el 2026-12-22
 
 ## Regla que vence en los próximos 15 días
 
-- **Manizales (carros)**: vence el 2026-12-30 (faltan 0 días)
-- **Armenia (carros)**: vence el 2026-12-31 (faltan 1 días)
-- **Armenia (motos)**: vence el 2026-12-31 (faltan 1 días)
-- **Bucaramanga (carros)**: vence el 2026-12-31 (faltan 1 días)
-- **Bucaramanga (motos)**: vence el 2026-12-31 (faltan 1 días)
-- **Buenaventura (carros)**: vence el 2026-12-31 (faltan 1 días)
-- **Cali (carros)**: vence el 2026-12-31 (faltan 1 días)
-- **Floridablanca (carros)**: vence el 2026-12-31 (faltan 1 días)
-- **Floridablanca (motos)**: vence el 2026-12-31 (faltan 1 días)
-- **Ibagué (carros)**: vence el 2026-12-31 (faltan 1 días)
-- **Popayán (carros)**: vence el 2026-12-31 (faltan 1 días)
-- **Popayán (motos)**: vence el 2026-12-31 (faltan 1 días)
+- **Armenia (carros)**: vence el 2026-12-31 (faltan 0 días)
+- **Armenia (motos)**: vence el 2026-12-31 (faltan 0 días)
+- **Bucaramanga (carros)**: vence el 2026-12-31 (faltan 0 días)
+- **Bucaramanga (motos)**: vence el 2026-12-31 (faltan 0 días)
+- **Buenaventura (carros)**: vence el 2026-12-31 (faltan 0 días)
+- **Cali (carros)**: vence el 2026-12-31 (faltan 0 días)
+- **Floridablanca (carros)**: vence el 2026-12-31 (faltan 0 días)
+- **Floridablanca (motos)**: vence el 2026-12-31 (faltan 0 días)
+- **Ibagué (carros)**: vence el 2026-12-31 (faltan 0 días)
+- **Popayán (carros)**: vence el 2026-12-31 (faltan 0 días)
+- **Popayán (motos)**: vence el 2026-12-31 (faltan 0 días)
