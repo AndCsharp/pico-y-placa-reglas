@@ -7,6 +7,13 @@
    "https://www.movilidadbogota.gov.co/pico-y-placa"
   ]
  },
+ "cali": {
+  "name": "Cali",
+  "since": "2027-01-02",
+  "urls": [
+   "https://www.cali.gov.co/movilidad/"
+  ]
+ },
  "cucuta": {
   "name": "Cúcuta",
   "since": "2026-12-03",

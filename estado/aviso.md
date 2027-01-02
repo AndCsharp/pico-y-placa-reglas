@@ -5,6 +5,8 @@ Ciudades de pico y placa que necesitan revisión. Para cada una, abre la fuente 
 - **Bogotá** (desde 2026-12-03)
   - https://bogota.gov.co/mi-ciudad/movilidad
   - https://www.movilidadbogota.gov.co/pico-y-placa
+- **Cali** (desde 2027-01-02)
+  - https://www.cali.gov.co/movilidad/
 - **Cúcuta** (desde 2026-12-03)
   - https://cucuta.gov.co/
 - **Ibagué** (desde 2026-12-03)
